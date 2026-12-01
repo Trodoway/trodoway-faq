@@ -1,0 +1,154 @@
+<!-- Tro Do Way - FAQ-pagina (CONCEPT 1-12-2026, NIET LIVE).
+     Wordt door het Odoo-loaderblok (concept/odoo-loader-faq.html) opgehaald en in /faq gezet.
+     {B} = GitHub Pages-map, {V} = versie uit versie.json; de loader vult ze in.
+     De vragen zelf staan in data/faq-<taal>.json. Opmaak gelijk aan de plattegrond-widget. -->
+<style>
+.tdwf{--g:#22693b;--g2:#1a522e;--gs:#eaf4ec;--fg:#1f2a22;--mu:#66736a;--bd:#d5ded7;--sel:#f0b429;color:var(--fg);font-family:inherit;max-width:820px;margin:0 auto;line-height:1.55}
+.tdwf *{box-sizing:border-box}
+.tdwf-meld{display:flex;gap:10px;align-items:flex-start;background:#fff8e6;border:1px solid #f3d98b;border-left:4px solid var(--sel);border-radius:10px;padding:12px 14px;margin:0 0 12px}
+.tdwf-meld strong:first-child{white-space:nowrap}
+.tdwf-meld p{margin:0}
+.tdwf-zoek{position:relative;margin:4px 0 12px}
+.tdwf-zoek label{display:block;font-weight:600;margin:0 0 6px}
+.tdwf-zoek input{width:100%;font:inherit;font-size:16px;color:var(--fg);padding:12px 14px 12px 42px;border:1px solid #b9c7bc;border-radius:999px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 24 24' fill='none' stroke='%2366736a' stroke-width='2.2' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='M20 20l-3.5-3.5'/%3E%3C/svg%3E") no-repeat 15px center}
+.tdwf-zoek input:focus{outline:none;border-color:var(--g);box-shadow:0 0 0 3px rgba(34,105,59,.18)}
+.tdwf-cats{display:flex;gap:8px;overflow-x:auto;padding:2px 0 10px;margin:0 0 6px;scrollbar-width:thin}
+.tdwf-cat{flex:0 0 auto;font:inherit;font-size:14px;padding:7px 14px;border-radius:999px;border:1px solid var(--bd);background:#fff;color:var(--fg);cursor:pointer;white-space:nowrap}
+.tdwf-cat[aria-pressed="true"]{background:var(--g);border-color:var(--g);color:#fff}
+.tdwf-cat:focus-visible,.tdwf-v button:focus-visible,.tdwf-knop:focus-visible{outline:3px solid var(--sel);outline-offset:2px}
+.tdwf-sec h2{font-size:1.15rem;margin:22px 0 8px;color:var(--g2)}
+.tdwf-item{border:1px solid var(--bd);border-radius:12px;margin:0 0 8px;background:#fff;scroll-margin-top:90px}
+.tdwf-v{margin:0;font-size:1rem}
+.tdwf-v button{display:flex;width:100%;align-items:center;justify-content:space-between;gap:12px;text-align:left;font:inherit;font-weight:600;color:var(--fg);background:none;border:0;padding:14px 16px;cursor:pointer;border-radius:12px;min-height:48px}
+.tdwf-v button:hover{background:var(--gs)}
+.tdwf-pijl{flex:0 0 auto;width:10px;height:10px;border-right:2px solid var(--g);border-bottom:2px solid var(--g);transform:rotate(45deg);margin-top:-4px;transition:transform .15s}
+.tdwf-v button[aria-expanded="true"] .tdwf-pijl{transform:rotate(-135deg);margin-top:4px}
+.tdwf-a{padding:0 16px 6px}
+.tdwf-a p{margin:0 0 10px}
+.tdwf-a a,.tdwf-meld a{color:var(--g);text-decoration:underline}
+.tdwf-niet{margin:22px 0 8px;padding:16px;border-radius:12px;background:var(--gs)}
+.tdwf-niet p{margin:0 0 10px;font-weight:600}
+.tdwf-contact{display:flex;flex-wrap:wrap;gap:8px}
+.tdwf-knop{display:inline-flex;align-items:center;min-height:44px;padding:9px 16px;border-radius:999px;background:var(--g);color:#fff!important;text-decoration:none!important;font-weight:600;font-size:15px;border:0;cursor:pointer;font-family:inherit}
+.tdwf-knop:hover{background:var(--g2)}
+.tdwf-knop+.tdwf-knop{background:#fff;color:var(--g)!important;border:1px solid var(--g)}
+.tdwf-knop+.tdwf-knop:hover{background:var(--gs)}
+.tdwf-leeg{color:var(--mu);margin:8px 0}
+.tdwf-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (prefers-reduced-motion:reduce){.tdwf-pijl{transition:none}}
+</style>
+<div class="tdwf" id="tdw-faq-blok">
+  <div class="tdwf-meldingen"></div>
+  <div class="tdwf-zoek"><label for="tdwf-q"></label><input type="search" id="tdwf-q" autocomplete="off" maxlength="300"></div>
+  <div class="tdwf-cats" role="group"></div>
+  <div class="tdwf-lijst"><p class="tdwf-leeg"></p></div>
+  <p class="tdwf-leeg tdwf-geen" hidden></p>
+  <div class="tdwf-niet"></div>
+  <p class="tdwf-sr" aria-live="polite"></p>
+</div>
+<script src="{B}widget/faq-kern.js?v={V}"></script>
+<script>
+(function () {
+  var F = window.TDWFaq, root = document.getElementById('tdw-faq-blok');
+  if (!F || !root || root.getAttribute('data-klaar')) return;
+  root.setAttribute('data-klaar', '1');
+  var host = root.closest('[data-taal]'), l = F.taal(host || root), $ = function (s) { return root.querySelector(s); };
+  var lijst = $('.tdwf-lijst'), q = $('#tdwf-q'), cats = $('.tdwf-cats'), geen = $('.tdwf-geen'), sr = $('.tdwf-sr');
+  var cat = '', D;
+  $('.tdwf-zoek label').textContent = F.t(l, 'zoek');
+  q.placeholder = F.t(l, 'zoekPh');
+  cats.setAttribute('aria-label', F.t(l, 'zoek'));
+  lijst.firstChild.textContent = F.t(l, 'laden');
+  geen.textContent = F.t(l, 'geenRes');
+  $('.tdwf-niet').innerHTML = '<p>' + F.esc(F.t(l, 'nietGevonden')) + '</p>' + F.contact(l);
+
+  F.laad(l).then(function (d) {
+    D = d;
+    // Seizoensmeldingen (verlopen zijn al weggefilterd)
+    $('.tdwf-meldingen').innerHTML = d.meldingen.map(function (m) {
+      return '<div class="tdwf-meld" role="note"><strong>' + F.esc(F.t(l, 'melding')) + '</strong><p>' + F.inline(m.tekst) + '</p></div>';
+    }).join('');
+    // Categorieknoppen
+    var cs = d.categorieen.filter(function (c) { return d.vragen.some(function (v) { return v.categorie === c.id; }); });
+    var los = d.vragen.filter(function (v) { return !cs.some(function (c) { return c.id === v.categorie; }); });
+    if (los.length) cs.push({ id: '_overig', titel: { nl: 'Overige vragen', fr: 'Autres questions', en: 'Other questions', de: 'Weitere Fragen' }[l] || 'Overige vragen' });
+    cats.innerHTML = '<button type="button" class="tdwf-cat" aria-pressed="true" data-c="">' + F.esc(F.t(l, 'alles')) + '</button>' +
+      cs.map(function (c) { return '<button type="button" class="tdwf-cat" aria-pressed="false" data-c="' + F.esc(c.id) + '">' + F.esc(c.titel) + '</button>'; }).join('');
+    // Vragen per categorie, als echte tekst in de pagina
+    lijst.innerHTML = cs.map(function (c) {
+      var vs = c.id === '_overig' ? los : d.vragen.filter(function (v) { return v.categorie === c.id; });
+      return '<section class="tdwf-sec" data-c="' + F.esc(c.id) + '"><h2>' + F.esc(c.titel) + '</h2>' + vs.map(function (v) {
+        var a = F.anker(v.id);
+        return '<div class="tdwf-item" id="' + F.esc(a) + '" data-id="' + F.esc(v.id) + '"><h3 class="tdwf-v"><button type="button" id="' + F.esc(a) + '-k" aria-expanded="false" aria-controls="' + F.esc(a) + '-a">' +
+          '<span>' + F.esc(v.vraag) + '</span><span class="tdwf-pijl" aria-hidden="true"></span></button></h3>' +
+          '<div class="tdwf-a" id="' + F.esc(a) + '-a" role="region" aria-labelledby="' + F.esc(a) + '-k" hidden>' + F.md(v.antwoord) + '</div></div>';
+      }).join('') + '</section>';
+    }).join('');
+    jsonld(d);
+    naarHash();
+  }).catch(function () {
+    lijst.innerHTML = '<p class="tdwf-leeg">' + F.esc(F.t(l, 'fout')) + '</p>';
+  });
+
+  function open(item, ja) {
+    var b = item.querySelector('button'), a = item.querySelector('.tdwf-a');
+    b.setAttribute('aria-expanded', ja ? 'true' : 'false');
+    a.hidden = !ja;
+  }
+  lijst.addEventListener('click', function (e) {
+    var b = e.target.closest('.tdwf-v button'); if (!b) return;
+    var item = b.closest('.tdwf-item'), ja = b.getAttribute('aria-expanded') !== 'true';
+    open(item, ja);
+    if (ja && history.replaceState) history.replaceState(null, '', '#' + item.id);
+  });
+  cats.addEventListener('click', function (e) {
+    var b = e.target.closest('.tdwf-cat'); if (!b) return;
+    cat = b.getAttribute('data-c');
+    [].forEach.call(cats.children, function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+    filter();
+  });
+  var tm;
+  q.addEventListener('input', function () { clearTimeout(tm); tm = setTimeout(filter, 120); });
+
+  function filter() {
+    if (!D) return;
+    var zoek = q.value.trim(), score = {}, n = 0, top = null;
+    if (zoek) F.zoek(D, zoek).forEach(function (r, i) { if (r.s >= 0.3) { score[r.v.id] = r.s; if (!i && r.s >= F.GOED) top = r.v.id; } });
+    [].forEach.call(lijst.querySelectorAll('.tdwf-sec'), function (s) {
+      var zicht = 0, inCat = !cat || s.getAttribute('data-c') === cat;
+      [].forEach.call(s.querySelectorAll('.tdwf-item'), function (it) {
+        var id = it.getAttribute('data-id'), ok = inCat && (!zoek || score[id] != null);
+        it.hidden = !ok; if (ok) zicht++;
+        if (zoek) open(it, id === top);
+      });
+      s.hidden = !zicht; n += zicht;
+    });
+    geen.hidden = n > 0;
+    var w1 = { nl: ['vraag', 'vragen', 'gevonden'], fr: ['question trouvée', 'questions trouvées', ''], en: ['question', 'questions', 'found'], de: ['Frage', 'Fragen', 'gefunden'] }[l] || ['', '', ''];
+    sr.textContent = zoek ? (n ? n + ' ' + w1[n === 1 ? 0 : 1] + (w1[2] ? ' ' + w1[2] : '') : F.t(l, 'geenRes')) : '';
+  }
+
+  function naarHash() {
+    var h = decodeURIComponent((location.hash || '').slice(1)), it = h && document.getElementById(h);
+    if (!it || !it.classList.contains('tdwf-item')) return;
+    if (it.hidden) { q.value = ''; cat = ''; filter(); }
+    open(it, true);
+    it.scrollIntoView({ block: 'start' });
+    it.querySelector('button').focus({ preventScroll: true });
+  }
+  window.addEventListener('hashchange', naarHash);
+
+  /* schema.org FAQPage in de <head> (één keer, vervangt een vorige versie van dit blok). */
+  function jsonld(d) {
+    var s = document.getElementById('tdwf-ld') || document.createElement('script');
+    s.type = 'application/ld+json'; s.id = 'tdwf-ld';
+    s.text = JSON.stringify({
+      '@context': 'https://schema.org', '@type': 'FAQPage', inLanguage: d.taal || l,
+      mainEntity: d.vragen.map(function (v) {
+        return { '@type': 'Question', name: v.vraag, acceptedAnswer: { '@type': 'Answer', text: F.md(v.antwoord) } };
+      })
+    });
+    if (!s.parentNode) document.head.appendChild(s);
+  }
+})();
+</script>
