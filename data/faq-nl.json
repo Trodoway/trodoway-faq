@@ -1,6 +1,6 @@
 {
   "taal": "nl",
-  "versie": 1,
+  "versie": 2,
   "bijgewerkt": "2026-12-01",
   "meldingen": [
     {"tekst": "Reserveren voor seizoen 2027 kan nu! Kies je data en je plek via [www.trodoway.be/boeken](https://www.trodoway.be/boeken).", "tot": "2027-01-31"}
@@ -29,8 +29,8 @@
       "id": "boeking-bevestigd",
       "categorie": "reserveren",
       "vraag": "Wanneer is mijn boeking definitief?",
-      "antwoord": "Pas als wij je aanvraag bevestigd hebben. We kijken elke aanvraag met de hand na, zodat we zeker weten dat je kampeermiddel op de plek past.\n\nNa onze bevestiging krijg je een mail met een betaalverzoek. Niets ontvangen? Kijk even in je spam: vooral bij Hotmail- en Outlook-adressen belandt die mail daar soms.",
-      "trefwoorden": ["bevestiging", "bevestigd", "definitief", "vast", "betaalverzoek", "betalen", "betaling", "geen mail", "spam", "hotmail", "outlook", "bevestigen", "confirmatie"],
+      "antwoord": "Pas als wij je aanvraag bevestigd hebben. We kijken elke aanvraag met de hand na, zodat we zeker weten dat je kampeermiddel op de plek past.\n\nNa onze bevestiging krijg je een mail met een betaalverzoek. Je betaalt het volledige bedrag in één keer. Is het totaal hoger dan € 300, dan betaal je de helft binnen 3 dagen na onze bevestiging en de andere helft uiterlijk een maand vóór je aankomst.\n\nNiets ontvangen? Kijk even in je spam: vooral bij Hotmail- en Outlook-adressen belandt die mail daar soms.",
+      "trefwoorden": ["bevestiging", "bevestigd", "definitief", "vast", "betaalverzoek", "betalen", "betaling", "geen mail", "spam", "hotmail", "outlook", "bevestigen", "confirmatie", "aanbetaling", "voorschot", "termijn", "in delen", "helft", "wanneer betalen"],
       "gecontroleerd": "2026-12-01"
     },
     {
@@ -39,6 +39,14 @@
       "vraag": "Kan ik al reserveren voor 2027?",
       "antwoord": "Ja! Sinds 1 december kun je reserveren voor seizoen 2027 via [www.trodoway.be/boeken](https://www.trodoway.be/boeken). Daar vind je ook de prijzen.",
       "trefwoorden": ["2027", "volgend jaar", "volgend seizoen", "nieuw seizoen", "vroegboeken", "al boeken", "zomer 2027", "wanneer open reserveren"],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "openingsperiode",
+      "categorie": "reserveren",
+      "vraag": "Wanneer is de camping open?",
+      "antwoord": "Dat verschilt per seizoen. Kies je data op [www.trodoway.be/boeken](https://www.trodoway.be/boeken): dan zie je meteen of we open zijn en welke plekken nog vrij zijn.",
+      "trefwoorden": ["open", "openingsperiode", "openingstijden", "geopend", "seizoen", "seizoensstart", "gesloten", "winter", "winterkamperen", "december", "kerstvakantie", "wanneer open", "het hele jaar"],
       "gecontroleerd": "2026-12-01"
     },
     {
@@ -61,7 +69,7 @@
       "id": "optie",
       "categorie": "reserveren",
       "vraag": "Kan ik een optie op een plek nemen?",
-      "antwoord": "Nee, een optie plaatsen kan helaas niet. Wel kun je een reservering tot 30 dagen voor aankomst annuleren, met aftrek van een kleine administratiekost. Alles staat in onze [algemene voorwaarden](https://www.trodoway.be/terms).",
+      "antwoord": "Nee, een optie plaatsen kan helaas niet. Wel kun je een reservering tot 30 dagen voor aankomst annuleren, met aftrek van € 10 administratiekosten. Alles staat in onze [algemene voorwaarden](https://www.trodoway.be/terms).",
       "trefwoorden": ["optie", "reserveren zonder betalen", "vasthouden", "plek vasthouden", "voorlopig", "in optie"],
       "gecontroleerd": "2026-12-01"
     },
@@ -69,7 +77,7 @@
       "id": "annuleren",
       "categorie": "reserveren",
       "vraag": "Wat als ik moet annuleren?",
-      "antwoord": "**Annuleer je tot 30 dagen voor aankomst**, dan betalen we het bedrag terug, min een kleine administratiekost.\n\n**Annuleer je later dan 30 dagen voor aankomst**, dan betalen we helaas niets terug. Vertrek je eerder dan gepland, dan is het volledige bedrag voor de gereserveerde periode verschuldigd.\n\nTip: sluit een annuleringsverzekering af voor onvoorziene omstandigheden.\n\nMoeten wij annuleren door onvoorziene omstandigheden, dan krijg je het volledige betaalde bedrag binnen 14 dagen terug, of zoeken we samen een andere datum. Alles staat in onze [algemene voorwaarden](https://www.trodoway.be/terms).",
+      "antwoord": "**Annuleer je tot 30 dagen voor aankomst**, dan betalen we het bedrag terug, min € 10 administratiekosten.\n\n**Annuleer je later dan 30 dagen voor aankomst**, dan betalen we helaas niets terug. Vertrek je eerder dan gepland, dan is het volledige bedrag voor de gereserveerde periode verschuldigd.\n\nTip: sluit een annuleringsverzekering af voor onvoorziene omstandigheden.\n\nMoeten wij annuleren door onvoorziene omstandigheden, dan krijg je het volledige betaalde bedrag binnen 14 dagen terug, of zoeken we samen een andere datum. Alles staat in onze [algemene voorwaarden](https://www.trodoway.be/terms).",
       "trefwoorden": ["annuleren", "annulering", "afzeggen", "cancel", "terugbetaling", "geld terug", "restitutie", "annuleringsverzekering", "slecht weer", "ziek", "eerder vertrekken", "anuleren"],
       "gecontroleerd": "2026-12-01"
     },
@@ -92,9 +100,9 @@
     {
       "id": "huurtenten",
       "categorie": "reserveren",
-      "vraag": "Kan ik ook een tent of hut huren?",
+      "vraag": "Kan ik ook een tent huren?",
       "antwoord": "Op dit moment kun je bij ons nog geen tent huren. We werken aan een paar bijzondere huurtenten, maar die zijn nog niet te boeken. Zodra er meer nieuws is, lees je het op [www.trodoway.be](https://www.trodoway.be).",
-      "trefwoorden": ["huren", "huurtent", "safaritent", "glamping", "hut", "hutten", "Tentes Légendaires", "tente", "accommodatie", "zonder eigen tent", "lodge", "chalet", "bed"],
+      "trefwoorden": ["huren", "huurtent", "safaritent", "glamping", "Tentes Légendaires", "tente", "accommodatie", "zonder eigen tent", "bed"],
       "gecontroleerd": "2026-12-01"
     },
     {
@@ -125,8 +133,16 @@
       "id": "uitchecken",
       "categorie": "aankomst",
       "vraag": "Hoe laat moet ik vertrekken?",
-      "antwoord": "Uitchecken doe je **voor 11:00**. Wil je later vertrekken? Dat kan alleen in overleg en tegen een vergoeding. Vraag het gerust aan de receptie.",
+      "antwoord": "Uitchecken doe je **voor 11:00**. Wil je later vertrekken? Dat kan alleen in overleg, voor € 5 per persoon. Vraag het gerust aan de receptie.",
       "trefwoorden": ["uitchecken", "check-out", "vertrek", "vertrekken", "hoe laat weg", "later vertrekken", "laatste dag", "uitcheck"],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "receptie",
+      "categorie": "aankomst",
+      "vraag": "Wanneer is de receptie open?",
+      "antwoord": "Tijdens de schoolvakanties is de receptie open van **8:30 tot 12:00** en van **14:00 tot 23:00**, net als de bar. Buiten de vakanties vind je de openingsuren op het bord bij de gastropub.\n\nGoed om te weten: inchecken kan van 14:00 tot 21:00 en uitchecken doe je voor 11:00.",
+      "trefwoorden": ["receptie", "openingsuren", "openingstijden", "open", "bemand", "balie", "onthaal", "accueil", "niemand", "wanneer open", "hoe laat open"],
       "gecontroleerd": "2026-12-01"
     },
     {
@@ -149,7 +165,7 @@
       "id": "tentplek-kampeerplek",
       "categorie": "plekken",
       "vraag": "Wat is het verschil tussen een tentenplek en een kampeerplek?",
-      "antwoord": "**Tentenplek:** grasondergrond, 6 A stroom en een eigen vuurplaats. Geen auto op de plek: je parkeert op loopafstand en leent een kruiwagen voor je spullen. Ook geschikt voor grotere tenten. Alle tentenplekken liggen direct aan de beek.\n\n**Kampeerplek:** geschikt voor tenten, auto's, daktenten, campers, vouwwagens en caravans. Een stevige natuurlijke ondergrond van steentjes of bosgrond, 6 A stroom en een eigen vuurplaats. Campers en caravans tot 6,5 meter.\n\nBekijk alle plekken op [www.trodoway.be/boeken](https://www.trodoway.be/boeken).",
+      "antwoord": "**Tentenplek:** grasondergrond, 6 A stroom en een eigen vuurplaats. Geen auto op de plek: je parkeert op loopafstand en leent een kruiwagen voor je spullen. Ook geschikt voor grotere tenten. Alle tentenplekken liggen direct aan de beek. De nieuwe tentenplekken 51 tot en met 56 zijn te boeken vanaf 1 juni 2027.\n\n**Kampeerplek:** geschikt voor tenten, auto's, daktenten, campers, vouwwagens en caravans. Een stevige natuurlijke ondergrond van steentjes of bosgrond, 6 A stroom en een eigen vuurplaats. Campers en caravans tot 6,5 meter.\n\nBekijk alle plekken op [www.trodoway.be/boeken](https://www.trodoway.be/boeken).",
       "trefwoorden": ["tentenplek", "tentplek", "kampeerplek", "verschil", "soort plek", "type plek", "gras", "beek", "daktent", "vouwwagen", "welke plek"],
       "gecontroleerd": "2026-12-01"
     },
@@ -205,7 +221,7 @@
       "id": "stroom",
       "categorie": "voorzieningen",
       "vraag": "Is er stroom op de plekken?",
-      "antwoord": "Ja, elke plek heeft een stroomaansluiting van **6 A met CEE-stekker**, goed voor ongeveer 1300 watt. Verloopstekkers en verlengkabels kun je bij ons huren.\n\nPer plek is **3 kWh per nacht** inbegrepen. Dat tellen we op over je hele verblijf: bij 4 nachten heb je dus 12 kWh. Het verbruik meten we per plek. Verbruik je meer, dan rekenen we **€ 0,60 per extra kWh**.\n\nWe zijn off-grid, dus een airco of een elektrische auto opladen kan niet. Een elektrisch kacheltje mag wel.",
+      "antwoord": "Ja, elke plek heeft een stroomaansluiting van **6 A met CEE-stekker**, goed voor ongeveer 1300 watt. Verloopstekkers en verlengkabels kun je bij ons huren voor € 2 per dag.\n\nPer plek is **3 kWh per nacht** inbegrepen. Dat tellen we op over je hele verblijf: bij 4 nachten heb je dus 12 kWh. Het verbruik meten we per plek. Verbruik je meer, dan rekenen we **€ 0,60 per extra kWh**.\n\nWe zijn off-grid, dus een airco of een elektrische auto opladen kan niet. Een elektrisch kacheltje mag wel.",
       "trefwoorden": ["stroom", "elektriciteit", "elektra", "aansluiting", "CEE", "stekker", "ampère", "6A", "kWh", "watt", "verlengkabel", "verloopstekker", "stopcontact", "stroomverbruik", "kacheltje", "verwarming"],
       "gecontroleerd": "2026-12-01"
     },
@@ -245,7 +261,7 @@
       "id": "wasmachine",
       "categorie": "voorzieningen",
       "vraag": "Is er een wasmachine of droger?",
-      "antwoord": "Ja, er staan een wasmachine en een droger, die je tegen betaling kunt gebruiken.",
+      "antwoord": "Ja, er staan een wasmachine en een droger. Een beurt kost € 4.",
       "trefwoorden": ["wasmachine", "droger", "wassen", "kleren wassen", "was doen", "laundry", "wasserette", "drogen"],
       "gecontroleerd": "2026-12-01"
     },
@@ -293,8 +309,8 @@
       "id": "gastropub-diner",
       "categorie": "eten",
       "vraag": "Kan ik bij jullie eten?",
-      "antwoord": "Ja! Op **vrijdag- en zaterdagavond** schuif je aan bij één lange tafel voor een gezellig driegangendiner met lokale producten: borrelplanken met vleeswaren en kazen uit de streek, daarna de BBQ met biologisch vlees, salades, groenten en huisgemaakte dips, en een dessert. We starten om **18:30**.\n\nWe houden beperkt rekening met allergenen. Vegetarisch of veganistisch eten kunnen we helaas niet aanbieden. Honden mogen niet mee naar binnen.\n\nMeer info en de prijs vind je op [www.trodoway.be/etendrinken](https://www.trodoway.be/etendrinken).",
-      "trefwoorden": ["eten", "diner", "restaurant", "gastropub", "avondeten", "menu", "BBQ", "vrijdag", "zaterdag", "lange tafel", "vegetarisch", "vegan", "allergie", "allergenen", "koken"],
+      "antwoord": "Ja! Op **vrijdag- en zaterdagavond** schuif je aan bij één lange tafel voor een gezellig driegangendiner met lokale producten: borrelplanken met vleeswaren en kazen uit de streek, daarna de BBQ met biologisch vlees, salades, groenten en huisgemaakte dips, en een dessert. We eten samen en starten voor iedereen om **18:30**; andere dagen of tijden zijn niet mogelijk.\n\n**Volwassenen:** € 39\n**Kinderen van 3 tot en met 11 jaar:** € 19\n**Kinderen onder 3 jaar:** eten gratis mee\n\nWe houden beperkt rekening met allergenen. Vegetarisch of veganistisch eten kunnen we helaas niet aanbieden. Honden mogen niet mee naar binnen. De gastropub is alleen open als de camping open is.\n\nMeer info vind je op [www.trodoway.be/etendrinken](https://www.trodoway.be/etendrinken).",
+      "trefwoorden": ["eten", "diner", "restaurant", "gastropub", "avondeten", "menu", "BBQ", "vrijdag", "zaterdag", "lange tafel", "vegetarisch", "vegan", "allergie", "allergenen", "koken", "prijs diner", "wat kost het diner", "kinderprijs", "18:30"],
       "gecontroleerd": "2026-12-01"
     },
     {
@@ -309,8 +325,8 @@
       "id": "pannenkoeken",
       "categorie": "eten",
       "vraag": "Kan ik bij jullie ontbijten?",
-      "antwoord": "Op **zaterdagochtend** bakken we verse pannenkoeken in de gastropub. Op andere dagen kun je verse broodjes bestellen bij de bakker (zie de vraag over brood).",
-      "trefwoorden": ["ontbijt", "ontbijten", "pannenkoeken", "pannenkoek", "zaterdagochtend", "ochtend", "breakfast"],
+      "antwoord": "Op **zaterdagochtend** bakken we verse pannenkoeken in de gastropub. Tijdens de schoolvakanties ook op **woensdagochtend**. Op andere dagen kun je verse broodjes bestellen bij de bakker (zie de vraag over brood).",
+      "trefwoorden": ["ontbijt", "ontbijten", "pannenkoeken", "pannenkoek", "zaterdagochtend", "woensdagochtend", "woensdag", "ochtend", "breakfast"],
       "gecontroleerd": "2026-12-01"
     },
     {
@@ -325,8 +341,8 @@
       "id": "bar",
       "categorie": "eten",
       "vraag": "Is er een bar?",
-      "antwoord": "Ja, in onze bar met terras kies je uit meer dan 30 Ardense bieren, koffie van Café Liégeois en een mooie selectie thee, cider en wijn. In de bar is ook gratis wifi.",
-      "trefwoorden": ["bar", "drinken", "bier", "biertje", "speciaalbier", "terras", "koffie", "wijn", "cafe", "drankje"],
+      "antwoord": "Ja, in onze bar met terras kies je uit meer dan 30 Ardense bieren, koffie van Café Liégeois en een mooie selectie thee, cider en wijn. In de bar is ook gratis wifi.\n\nTijdens de schoolvakanties is de bar open van **8:30 tot 12:00** en van **14:00 tot 23:00**. Is de bar 's avonds eerder leeg, dan gaan we soms wat eerder dicht. Op **zondagavond** is de bar altijd gesloten. Buiten de vakanties vind je de openingsuren op het bord bij de gastropub.",
+      "trefwoorden": ["bar", "drinken", "bier", "biertje", "speciaalbier", "terras", "koffie", "wijn", "cafe", "drankje", "openingsuren", "openingstijden", "hoe laat open", "zondag", "gesloten"],
       "gecontroleerd": "2026-12-01"
     },
     {
@@ -351,6 +367,14 @@
       "vraag": "Zijn er stiltetijden? Mag ik muziek draaien?",
       "antwoord": "Tussen **23:00 en 08:00** is het stil op de camping. Rustig bijpraten bij het vuur mag natuurlijk, zolang andere gasten er geen last van hebben.\n\nMuziek is niet toegestaan: we zijn een natuurcamping en houden het graag rustig.",
       "trefwoorden": ["stilte", "stiltetijd", "nachtrust", "lawaai", "geluid", "muziek", "speaker", "boxje", "radio", "feest", "rustig", "bedtijd"],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "dagbezoekers",
+      "categorie": "huisregels",
+      "vraag": "Mogen vrienden of familie op bezoek komen?",
+      "antwoord": "Ja, na overleg vooraf. Laat ons op tijd weten wie er wanneer langskomt, via [info@trodoway.be](mailto:info@trodoway.be). Een dagbezoeker betaalt **€ 2,50 per persoon**.",
+      "trefwoorden": ["bezoek", "bezoekers", "dagbezoek", "dagbezoeker", "vrienden", "familie", "langskomen", "visite", "gasten ontvangen", "op bezoek"],
       "gecontroleerd": "2026-12-01"
     },
     {
@@ -397,7 +421,7 @@
       "id": "regen",
       "categorie": "omgeving",
       "vraag": "Wat doen we als het regent?",
-      "antwoord": "Dan schuif je aan in onze nieuwe ruimte: daar zijn een keuken, tafels en wifi. Ook de bar met terras is een fijne plek om te schuilen. Zoek je een uitstap, kijk dan bij [www.trodoway.be/avonturen](https://www.trodoway.be/avonturen), bijvoorbeeld voor de grotten in de buurt.",
+      "antwoord": "Dan schuif je aan in Plan B, onze nieuwe ruimte: daar zijn een keuken, tafels en wifi. Ook de bar met terras is een fijne plek om te schuilen. Zoek je een uitstap, kijk dan bij [www.trodoway.be/avonturen](https://www.trodoway.be/avonturen), bijvoorbeeld voor de grotten in de buurt.",
       "trefwoorden": ["regen", "slecht weer", "regenachtig", "binnen", "schuilen", "plan B", "keuken", "ruimte", "overdekt", "koud"],
       "gecontroleerd": "2026-12-01"
     },
@@ -405,8 +429,16 @@
       "id": "wifi-bereik",
       "categorie": "praktisch",
       "vraag": "Is er wifi of mobiel bereik?",
-      "antwoord": "In ons valleitje is er (bijna) **geen mobiel bereik**. Ideaal om te onthaasten! Gratis wifi vind je in de bar en in de nieuwe ruimte.",
-      "trefwoorden": ["wifi", "wi-fi", "wlan", "internet", "bereik", "netwerk", "4G", "5G", "gsm", "telefoon", "mobiel", "ontvangst", "thuiswerken", "workation", "bellen"],
+      "antwoord": "In ons valleitje is er (bijna) **geen mobiel bereik**. Ideaal om te onthaasten! Gratis wifi vind je in de bar en in Plan B, onze nieuwe ruimte. Snel internet is het niet.",
+      "trefwoorden": ["wifi", "wi-fi", "wlan", "internet", "bereik", "netwerk", "4G", "5G", "gsm", "telefoon", "mobiel", "ontvangst", "bellen"],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "werken",
+      "categorie": "praktisch",
+      "vraag": "Kan ik op de camping werken?",
+      "antwoord": "Eerlijk gezegd is Tro Do Way niet ingericht om te werken. Er is **geen snel internet**, en in de bar kun je niet werken. Moet je toch even iets doen, dan kan dat alleen in Plan B, onze nieuwe ruimte. Reken niet op videobellen of grote bestanden versturen: je bent hier vooral om te onthaasten.",
+      "trefwoorden": ["werken", "thuiswerken", "workation", "laptop", "online vergaderen", "videobellen", "zoom", "teams", "snel internet", "kantoor", "remote"],
       "gecontroleerd": "2026-12-01"
     },
     {

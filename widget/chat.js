@@ -62,7 +62,7 @@
   var w = document.createElement('div'); w.className = 'tdwc' + (boek ? ' tdwc-boek' : '');
   w.innerHTML =
     '<button type="button" class="tdwc-bol" aria-expanded="false" aria-controls="tdwc-paneel" aria-label="' + esc(t('bubbel')) + '" title="' + esc(t('bubbel')) + '">' +
-      '<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1.1-4.6A8 8 0 1 1 21 12z"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.2 2.4c-.5.2-.7.6-.7 1.1v.5"/><circle cx="12" cy="16.3" r=".6" fill="currentColor"/></svg>' +
+      '<svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M5 3.5h14a2.5 2.5 0 0 1 2.5 2.5v9a2.5 2.5 0 0 1-2.5 2.5h-8.2l-4.6 3.6c-.4.3-.9 0-.9-.4v-3.2H5A2.5 2.5 0 0 1 2.5 15V6A2.5 2.5 0 0 1 5 3.5z"/><text x="12" y="14.4" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700" style="fill:var(--g)">?</text></svg>' +
     '</button>' +
     '<div class="tdwc-paneel" id="tdwc-paneel" role="dialog" aria-modal="false" aria-labelledby="tdwc-titel" hidden>' +
       '<div class="tdwc-kop"><h2 id="tdwc-titel">' + esc(t('titel')) + '</h2><button type="button" class="tdwc-x" aria-label="' + esc(t('sluit')) + '">&times;</button></div>' +
