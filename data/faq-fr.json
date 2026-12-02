@@ -1,0 +1,1127 @@
+{
+  "taal": "fr",
+  "versie": 3,
+  "bijgewerkt": "2026-12-02",
+  "bron": "vertaling van faq-nl.json versie 3",
+  "meldingen": [
+    {
+      "tekst": "Les réservations pour la saison 2027 sont ouvertes! Choisis tes dates et ton emplacement sur [www.trodoway.be/fr/boeken](https://www.trodoway.be/fr/boeken).",
+      "tot": "2027-01-31"
+    }
+  ],
+  "categorieen": [
+    {
+      "id": "reserveren",
+      "titel": "Réserver & annuler"
+    },
+    {
+      "id": "aankomst",
+      "titel": "Arrivée & départ"
+    },
+    {
+      "id": "plekken",
+      "titel": "Emplacements & matériel de camping"
+    },
+    {
+      "id": "voorzieningen",
+      "titel": "Électricité, eau & sanitaires"
+    },
+    {
+      "id": "vuur",
+      "titel": "Feu & barbecue"
+    },
+    {
+      "id": "eten",
+      "titel": "Gastropub & pain"
+    },
+    {
+      "id": "huisregels",
+      "titel": "Chiens & règlement"
+    },
+    {
+      "id": "omgeving",
+      "titel": "Environs & activités"
+    },
+    {
+      "id": "praktisch",
+      "titel": "Pratique"
+    }
+  ],
+  "vragen": [
+    {
+      "id": "hoe-reserveren",
+      "categorie": "reserveren",
+      "vraag": "Comment réserver un emplacement?",
+      "antwoord": "En ligne, via [www.trodoway.be/fr/boeken](https://www.trodoway.be/fr/boeken). Choisis tes dates et ton matériel de camping: tu vois tout de suite quels emplacements sont libres et adaptés. Clique ensuite sur **Envoyer ta demande**.\n\nAttention: ta réservation en ligne est une **demande**. Nous confirmons chaque réservation nous-mêmes, à la main, après avoir vérifié une dernière fois que ton matériel de camping tient bien sur l'emplacement. Tu ne paies qu'après notre confirmation.",
+      "trefwoorden": [
+        "réserver",
+        "réservation",
+        "reserver",
+        "reservation",
+        "booking",
+        "demande",
+        "réserver un emplacement",
+        "comment réserver",
+        "en ligne",
+        "resa"
+      ],
+      "gecontroleerd": "2026-12-02"
+    },
+    {
+      "id": "boeking-bevestigd",
+      "categorie": "reserveren",
+      "vraag": "Quand ma réservation est-elle définitive?",
+      "antwoord": "Nous vérifions chaque demande à la main, pour être sûrs que ton matériel de camping tient sur l'emplacement. Tu reçois ensuite de notre part un e-mail avec la confirmation et une demande de paiement. Tu ne paies donc qu'après notre confirmation.\n\nSi le total est de 300 € ou moins, tu paies tout en une fois. S'il dépasse 300 €, tu paies la moitié dans les 3 jours qui suivent notre confirmation et l'autre moitié au plus tard un mois avant ton arrivée.\n\nTa réservation est **définitive dès que nous avons reçu ton paiement** (si tu paies en deux fois: dès que la première moitié est arrivée).\n\nRien reçu? Jette un œil dans tes spams: surtout avec les adresses Hotmail et Outlook, ce mail y atterrit parfois.",
+      "trefwoorden": [
+        "confirmation",
+        "confirmé",
+        "confirmée",
+        "définitif",
+        "définitive",
+        "demande de paiement",
+        "payer",
+        "paiement",
+        "pas reçu de mail",
+        "spam",
+        "hotmail",
+        "outlook",
+        "acompte",
+        "en deux fois",
+        "moitié",
+        "quand payer"
+      ],
+      "gecontroleerd": "2026-12-02"
+    },
+    {
+      "id": "reserveren-2027",
+      "categorie": "reserveren",
+      "vraag": "Puis-je déjà réserver pour 2027?",
+      "antwoord": "Oui! Depuis le 1er décembre, tu peux réserver pour la saison 2027 via [www.trodoway.be/fr/boeken](https://www.trodoway.be/fr/boeken). Tu y trouves aussi les prix.",
+      "trefwoorden": [
+        "2027",
+        "l'année prochaine",
+        "saison prochaine",
+        "nouvelle saison",
+        "réserver tôt",
+        "déjà réserver",
+        "été 2027",
+        "quand réserver"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "openingsperiode",
+      "categorie": "reserveren",
+      "vraag": "Quand le camping est-il ouvert?",
+      "antwoord": "Cela dépend de la saison. Choisis tes dates sur [www.trodoway.be/fr/boeken](https://www.trodoway.be/fr/boeken): tu vois tout de suite si nous sommes ouverts et quels emplacements sont encore libres.",
+      "trefwoorden": [
+        "ouvert",
+        "ouverture",
+        "période d'ouverture",
+        "saison",
+        "début de saison",
+        "fermé",
+        "hiver",
+        "camping d'hiver",
+        "décembre",
+        "vacances de Noël",
+        "quand ouvert",
+        "toute l'année"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "plek-kiezen",
+      "categorie": "reserveren",
+      "vraag": "Puis-je choisir mon emplacement?",
+      "antwoord": "Oui. Pendant la réservation en ligne, tu choisis toi-même ton emplacement, car aucun ne se ressemble: au bord du ruisseau, à l'ombre ou plutôt au soleil. Tu peux aussi nous laisser choisir un bel emplacement pour toi.\n\nTu préfères un autre emplacement après avoir réservé? Envoie-nous un e-mail avec l'emplacement souhaité, et nous regardons si nous pouvons le modifier.\n\nBon à savoir: la numérotation des emplacements a récemment changé, donc sur d'anciennes photos, les panneaux peuvent encore afficher un autre numéro.",
+      "trefwoorden": [
+        "choisir emplacement",
+        "choisir",
+        "même emplacement",
+        "autre emplacement",
+        "changer d'emplacement",
+        "numéro",
+        "numéro d'emplacement",
+        "emplacement préféré"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "prijzen",
+      "categorie": "reserveren",
+      "vraag": "Combien coûte une nuit?",
+      "antwoord": "Les prix dépendent de la saison, des vacances et de ton matériel de camping. Tu vois le prix actuel dès que tu choisis tes dates sur [www.trodoway.be/fr/boeken](https://www.trodoway.be/fr/boeken).",
+      "trefwoorden": [
+        "prix",
+        "tarif",
+        "tarifs",
+        "coût",
+        "combien",
+        "payer",
+        "par nuit",
+        "pas cher",
+        "cher",
+        "réduction"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "optie",
+      "categorie": "reserveren",
+      "vraag": "Puis-je prendre une option sur un emplacement?",
+      "antwoord": "Non, malheureusement, il n'est pas possible de prendre une option. Tu peux par contre annuler une réservation jusqu'à 30 jours avant l'arrivée, moins 10 € de frais administratifs (que nous ne retenons que si nous remboursons quelque chose). Tout figure dans nos [conditions générales](https://www.trodoway.be/fr/terms).",
+      "trefwoorden": [
+        "option",
+        "réserver sans payer",
+        "bloquer",
+        "bloquer un emplacement",
+        "provisoire",
+        "garder un emplacement"
+      ],
+      "gecontroleerd": "2026-12-02"
+    },
+    {
+      "id": "annuleren",
+      "categorie": "reserveren",
+      "vraag": "Que se passe-t-il si je dois annuler?",
+      "antwoord": "Tu annules par e-mail à [info@trodoway.be](mailto:info@trodoway.be). C'est la date à laquelle nous recevons ton e-mail qui compte.\n\n**Si tu annules jusqu'à 30 jours avant l'arrivée**, nous te remboursons le montant payé, moins 10 € de frais administratifs. Ces 10 € ne sont retenus que si nous remboursons quelque chose.\n\n**Si tu annules moins de 30 jours avant l'arrivée**, nous ne remboursons malheureusement rien. Si tu pars plus tôt que prévu, le montant total de la période réservée reste dû.\n\nConseil: souscris une assurance annulation pour les imprévus.\n\nSi c'est nous qui devons annuler à cause de circonstances imprévues, tu récupères le montant total payé dans les 14 jours, ou nous cherchons ensemble une autre date. Tout figure dans nos [conditions générales](https://www.trodoway.be/fr/terms).",
+      "trefwoorden": [
+        "annuler",
+        "annulation",
+        "anuler",
+        "cancel",
+        "remboursement",
+        "rembourser",
+        "récupérer",
+        "assurance annulation",
+        "mauvais temps",
+        "malade",
+        "partir plus tôt"
+      ],
+      "gecontroleerd": "2026-12-02"
+    },
+    {
+      "id": "groepen",
+      "categorie": "reserveren",
+      "vraag": "Puis-je venir en groupe?",
+      "antwoord": "Uniquement sur demande. Tro Do Way est un petit camping nature, peu équipé pour les grands groupes. Il n'y a pas de terrain de groupe séparé.\n\nPar emplacement, il y a 1 matériel de camping avec au maximum 1 petite tente d'appoint. Plus de tentes, c'est donc plus d'emplacements. Tu viens en groupe? Contacte-nous d'abord via [info@trodoway.be](mailto:info@trodoway.be), et nous regardons ensemble les possibilités.",
+      "trefwoorden": [
+        "groupe",
+        "groupes",
+        "amis",
+        "famille",
+        "bande d'amis",
+        "mouvement de jeunesse",
+        "scouts",
+        "association",
+        "beaucoup de personnes",
+        "fête",
+        "EVJF",
+        "EVG"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "meerdere-plekken",
+      "categorie": "reserveren",
+      "vraag": "Puis-je réserver plusieurs emplacements côte à côte?",
+      "antwoord": "Bien sûr. Fais une réservation par emplacement et indique dans la note près de qui tu souhaites être. Vous êtes plus de 6 adultes? Contacte-nous d'abord.",
+      "trefwoorden": [
+        "plusieurs emplacements",
+        "côte à côte",
+        "ensemble",
+        "à côté",
+        "deux emplacements",
+        "voisins",
+        "amis à côté"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "huurtenten",
+      "categorie": "reserveren",
+      "vraag": "Puis-je aussi louer une tente?",
+      "antwoord": "Pour le moment, il n'est pas encore possible de louer une tente chez nous. Nous préparons quelques tentes de location un peu spéciales, mais elles ne sont pas encore réservables. Dès qu'il y a du nouveau, tu le liras sur [www.trodoway.be/fr](https://www.trodoway.be/fr).",
+      "trefwoorden": [
+        "louer",
+        "location",
+        "tente de location",
+        "tente safari",
+        "glamping",
+        "Tentes Légendaires",
+        "hébergement",
+        "sans tente",
+        "lit"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "inchecken",
+      "categorie": "aankomst",
+      "vraag": "À quelle heure puis-je arriver?",
+      "antwoord": "Tu es le bienvenu **tous les jours de 14h00 à 21h00**. À ton arrivée, passe d'abord à la réception, avant d'installer ta tente, ton camping-car ou ta caravane.\n\nTu arrives un **vendredi ou un samedi**? Entre 18h00 et 20h00, tu ne peux pas t'enregistrer, car nous servons alors le dîner au gastropub. Prévois ton arrivée avant 18h00 ou après 20h00.",
+      "trefwoorden": [
+        "arrivée",
+        "arriver",
+        "enregistrement",
+        "check-in",
+        "à quelle heure",
+        "heure d'arrivée",
+        "réception",
+        "accueil",
+        "vendredi",
+        "samedi"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "eerder-inchecken",
+      "categorie": "aankomst",
+      "vraag": "Puis-je arriver avant 14h00?",
+      "antwoord": "Arriver plus tôt n'est malheureusement pas possible: nous avons besoin de ce temps pour l'entretien et pour souffler un peu nous-mêmes. Il n'y a pas non plus de parking sur le camping où tu pourrais attendre 14h00.",
+      "trefwoorden": [
+        "plus tôt",
+        "tôt",
+        "arriver plus tôt",
+        "avant 14",
+        "matin",
+        "attendre",
+        "early"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "laat-aankomen",
+      "categorie": "aankomst",
+      "vraag": "J'arrive après 21h00. Est-ce possible?",
+      "antwoord": "Arriver après 21h00 n'est possible que si tu l'as **convenu avec nous à l'avance**. Appelle-nous ou écris-nous donc à temps: [info@trodoway.be](mailto:info@trodoway.be) ou +32 61 39 52 93.\n\nEntre 22h00 et 08h00, aucun véhicule à moteur ne peut circuler sur le camping. Si tu arrives plus tard, tu gares ta voiture à côté du camping et tu vas à pied jusqu'à ton emplacement.",
+      "trefwoorden": [
+        "tard",
+        "plus tard",
+        "après 21",
+        "soir",
+        "nuit",
+        "embouteillage",
+        "retard",
+        "arriver tard",
+        "en retard",
+        "véhicules",
+        "rouler après 22"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "uitchecken",
+      "categorie": "aankomst",
+      "vraag": "À quelle heure dois-je partir?",
+      "antwoord": "Le départ se fait **avant 11h00**. Tu veux partir plus tard? C'est possible uniquement en concertation, pour 5 € par personne. Demande-le simplement à la réception.",
+      "trefwoorden": [
+        "départ",
+        "partir",
+        "check-out",
+        "heure de départ",
+        "partir plus tard",
+        "dernier jour",
+        "quitter"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "receptie",
+      "categorie": "aankomst",
+      "vraag": "Quand la réception est-elle ouverte?",
+      "antwoord": "Pendant les vacances scolaires, la réception est ouverte de **8h30 à 12h00** et de **14h00 à 23h00**, comme le bar. En dehors des vacances, tu trouves les heures d'ouverture sur le panneau près du gastropub.\n\nBon à savoir: l'arrivée se fait de 14h00 à 21h00 et le départ avant 11h00.",
+      "trefwoorden": [
+        "réception",
+        "accueil",
+        "heures d'ouverture",
+        "horaires",
+        "ouvert",
+        "quand ouvert",
+        "personne",
+        "à quelle heure ouvert"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "adres",
+      "categorie": "aankomst",
+      "vraag": "Quelle est l'adresse?",
+      "antwoord": "Camping Tro Do Way, Rue Trô Do Wé 2, 6687 Bertogne, Belgique. [Planifie ton trajet avec Google Maps](https://www.google.com/maps/search/?api=1&query=Rue+Tr%C3%B4+Do+W%C3%A9+2+6687+Bertogne).",
+      "trefwoorden": [
+        "adresse",
+        "où",
+        "situation",
+        "itinéraire",
+        "trajet",
+        "navigation",
+        "gps",
+        "google maps",
+        "Bertogne",
+        "localisation",
+        "comment venir"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "parkeren",
+      "categorie": "aankomst",
+      "vraag": "Où puis-je garer ma voiture?",
+      "antwoord": "Par emplacement, **1 voiture maximum** est autorisée sur le camping. Sur un emplacement camping (sol stable), elle peut rester sur ton emplacement. Pour les emplacements tente, tu ne peux pas aller en voiture jusqu'à ton emplacement: tu te gares sur l'un de nos parkings à distance de marche, et des brouettes sont prêtes pour tes affaires.\n\nUne deuxième voiture se gare sur le parking à côté du camping. Sur le camping, la vitesse est limitée à 5 km/h et les chemins doivent toujours rester libres pour les services de secours.",
+      "trefwoorden": [
+        "parking",
+        "garer",
+        "se garer",
+        "voiture",
+        "stationner",
+        "deuxième voiture",
+        "voiture supplémentaire",
+        "brouette",
+        "affaires",
+        "remorque",
+        "vitesse",
+        "5 km"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "tentplek-kampeerplek",
+      "categorie": "plekken",
+      "vraag": "Quelle est la différence entre un emplacement tente et un emplacement camping?",
+      "antwoord": "**Emplacement tente:** sol en herbe, électricité 6 A et un foyer fixe. Pas de voiture sur l'emplacement: tu te gares à distance de marche et tu empruntes une brouette pour tes affaires. Convient aussi aux grandes tentes. Tous les emplacements tente sont directement au bord du ruisseau. Les nouveaux emplacements tente 51 à 56 sont réservables à partir du 1er juin 2027.\n\n**Emplacement camping:** pour tentes, voitures, tentes de toit, camping-cars, tentes-caravanes et caravanes. Un sol naturel stable de gravillons ou de terre forestière, électricité 6 A et un foyer. Camping-cars et caravanes jusqu'à 6,5 mètres.\n\nDécouvre tous les emplacements sur [www.trodoway.be/fr/boeken](https://www.trodoway.be/fr/boeken).",
+      "trefwoorden": [
+        "emplacement tente",
+        "emplacement camping",
+        "différence",
+        "type d'emplacement",
+        "herbe",
+        "ruisseau",
+        "tente de toit",
+        "tente-caravane",
+        "quel emplacement"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "maximale-lengte",
+      "categorie": "plekken",
+      "vraag": "Puis-je venir avec un grand camping-car ou une grande caravane?",
+      "antwoord": "À cause de nos chemins étroits, de nos virages serrés et de la végétation dense, la **longueur maximale est de 6,5 mètres**. Si ton véhicule est plus long, nous devrons malheureusement te refuser à l'arrivée et tu n'auras pas droit à un remboursement.",
+      "trefwoorden": [
+        "camping-car",
+        "camping car",
+        "mobilhome",
+        "caravane",
+        "longueur",
+        "grand",
+        "long",
+        "mètres",
+        "6,5",
+        "6.5",
+        "van",
+        "fourgon",
+        "tente-caravane"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "plek-caravan",
+      "categorie": "plekken",
+      "vraag": "Quel emplacement choisir avec une caravane ou un camping-car?",
+      "antwoord": "Choisis alors un emplacement camping spacieux et facile d'accès. Tous les emplacements ne sont pas aussi faciles à atteindre avec une caravane: à certains endroits, le chemin est sans issue et les virages sont serrés.\n\nTu hésites? Laisse-nous choisir un emplacement pour toi: nous ne confirmons chaque demande qu'après avoir vérifié que ton matériel de camping y tient.",
+      "trefwoorden": [
+        "caravane",
+        "camping-car",
+        "quel emplacement",
+        "emplacement spacieux",
+        "grand emplacement",
+        "accessible",
+        "manœuvrer",
+        "tourner",
+        "ombre"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "bijzettent",
+      "categorie": "plekken",
+      "vraag": "Puis-je installer une petite tente en plus?",
+      "antwoord": "Par emplacement, **1 matériel de camping** est autorisé, avec au maximum **1 petite tente d'appoint** dans laquelle on ne peut pas se tenir debout. Tu as besoin de plus de tentes? Réserve alors un emplacement supplémentaire.",
+      "trefwoorden": [
+        "tente d'appoint",
+        "tente supplémentaire",
+        "deuxième tente",
+        "tente enfant",
+        "deux tentes",
+        "petite tente",
+        "auvent",
+        "nombre de tentes"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "partytent",
+      "categorie": "plekken",
+      "vraag": "Puis-je installer une tente de réception ou un tarp?",
+      "antwoord": "Les tentes de réception (barnums) ne sont pas autorisées, mais tendre un joli **tarp** est tout à fait permis! Ainsi, le camping garde son ambiance naturelle.",
+      "trefwoorden": [
+        "tente de réception",
+        "barnum",
+        "tonnelle",
+        "tarp",
+        "bâche",
+        "toile",
+        "pavillon",
+        "abri",
+        "auvent"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "hangmat",
+      "categorie": "plekken",
+      "vraag": "Y a-t-il de la place pour un hamac?",
+      "antwoord": "Oui, nous avons quelques emplacements avec des arbres adaptés pour monter un beau bivouac. Indique dans la note de ta réservation que tu viens avec un hamac.",
+      "trefwoorden": [
+        "hamac",
+        "hammock",
+        "bivouac",
+        "arbres",
+        "arbre",
+        "suspendre",
+        "bushcraft",
+        "tarp"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "grondzeil",
+      "categorie": "plekken",
+      "vraag": "Puis-je utiliser un tapis de sol?",
+      "antwoord": "Uniquement un tapis de sol **respirant**, comme un tapis de tente ou une toile en mesh. Les tapis de sol non respirants ne sont pas autorisés: ils étouffent le sol et abîment l'herbe.\n\nSans tapis de sol, c'est très bien aussi: les tentes sont respirantes.",
+      "trefwoorden": [
+        "tapis de sol",
+        "bâche",
+        "tapis de tente",
+        "sol",
+        "mesh",
+        "respirant",
+        "plastique",
+        "toile de sol"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "stroom",
+      "categorie": "voorzieningen",
+      "vraag": "Y a-t-il de l'électricité sur les emplacements?",
+      "antwoord": "Oui, chaque emplacement dispose d'un raccordement électrique de **6 A avec prise CEE**, soit environ 1300 watts. Tu peux louer des adaptateurs et des rallonges chez nous pour 2 € par jour.\n\nPar emplacement, **3 kWh par nuit** sont inclus. Nous les additionnons sur l'ensemble de ton séjour: pour 4 nuits, tu as donc 12 kWh. La consommation est mesurée par emplacement. Si tu consommes plus, nous comptons **0,60 € par kWh supplémentaire**.\n\nNous sommes hors réseau (off-grid): il n'est donc pas possible d'utiliser un climatiseur ni de recharger une voiture électrique. Un petit radiateur électrique est autorisé.",
+      "trefwoorden": [
+        "électricité",
+        "courant",
+        "raccordement",
+        "CEE",
+        "prise",
+        "ampère",
+        "6A",
+        "kWh",
+        "watt",
+        "rallonge",
+        "adaptateur",
+        "consommation",
+        "radiateur",
+        "chauffage"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "airco-auto-laden",
+      "categorie": "voorzieningen",
+      "vraag": "Puis-je utiliser un climatiseur ou recharger ma voiture électrique?",
+      "antwoord": "Non. Nous sommes hors réseau (off-grid) et fonctionnons avec un générateur et des batteries, avec une alimentation électrique limitée. C'est pourquoi les climatiseurs ne sont pas autorisés et tu ne peux pas recharger de voiture électrique chez nous.",
+      "trefwoorden": [
+        "climatiseur",
+        "climatisation",
+        "clim",
+        "airco",
+        "voiture électrique",
+        "recharger",
+        "borne de recharge",
+        "VE",
+        "tesla",
+        "hybride",
+        "off-grid",
+        "hors réseau"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "douches",
+      "categorie": "voorzieningen",
+      "vraag": "Comment fonctionnent les douches?",
+      "antwoord": "Nos sanitaires sont chauffés. Les douches fonctionnent avec des jetons: **1 € = 5 minutes d'eau chaude**. Ainsi, nous utilisons notre précieuse eau de source avec parcimonie.",
+      "trefwoorden": [
+        "douche",
+        "douches",
+        "se doucher",
+        "eau chaude",
+        "jeton",
+        "jetons",
+        "sanitaires",
+        "toilettes",
+        "wc",
+        "salle de bain"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "drinkwater",
+      "categorie": "voorzieningen",
+      "vraag": "L'eau est-elle potable?",
+      "antwoord": "Notre eau est de l'eau de source, issue d'une source naturelle. Elle est filtrée et testée chaque mois, mais ce n'est **pas de l'eau potable officiellement reconnue**. Utilise-la donc à ta propre appréciation.\n\nL'eau est recueillie dans un réservoir et n'est pas illimitée: utilise-la avec parcimonie. Le lavage des voitures n'est pas autorisé.",
+      "trefwoorden": [
+        "eau potable",
+        "eau",
+        "boire",
+        "eau du robinet",
+        "eau de source",
+        "potable",
+        "remplir",
+        "réservoir",
+        "jerrican"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "afvalwater",
+      "categorie": "voorzieningen",
+      "vraag": "Où puis-je vider mes toilettes chimiques ou mes eaux grises?",
+      "antwoord": "Les toilettes chimiques se vident uniquement au point de vidange du **deuxième bâtiment sanitaire**. Nous n'avons pas de point de vidange pour les eaux grises; le plus proche se trouve à Houffalize.\n\nLes eaux usées ne peuvent jamais être déversées sur le terrain ni dans le ruisseau.",
+      "trefwoorden": [
+        "toilettes chimiques",
+        "cassette",
+        "vider",
+        "eaux grises",
+        "eaux usées",
+        "point de vidange",
+        "vidange",
+        "borne camping-car",
+        "dump"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "wasmachine",
+      "categorie": "voorzieningen",
+      "vraag": "Y a-t-il une machine à laver ou un sèche-linge?",
+      "antwoord": "Oui, il y a une machine à laver et un sèche-linge. Un cycle coûte 4 €.",
+      "trefwoorden": [
+        "machine à laver",
+        "sèche-linge",
+        "laver",
+        "lessive",
+        "linge",
+        "laverie",
+        "sécher"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "vuur-stoken",
+      "categorie": "vuur",
+      "vraag": "Puis-je faire un feu de camp?",
+      "antwoord": "Un petit feu est permis, mais **uniquement si la météo le permet**. C'est nous qui décidons si c'est assez sûr. Nous le faisons avec un code feu, que tu vois sur place à la réception et sur le panneau:\n\n**Vert:** un petit feu de camp est permis.\n**Orange:** pas de feu ouvert; un barbecue et un poêle à bois fermé sont permis.\n**Rouge:** pas de feu, uniquement un barbecue au gaz.\n\nLe code peut changer chaque jour, aussi à cause d'une interdiction officielle de la province. Nous ne pouvons donc pas te promettre à l'avance que tu pourras faire du feu.\n\nLes règles: le feu uniquement dans une **vasque à feu fermée**, jamais directement sur l'herbe. Toujours un seau d'eau à côté du feu, ne jamais le laisser sans surveillance et l'éteindre avant d'aller dormir. Les cendres vont dans la brouette à cendres près de l'abri à bois, pas dans la forêt ni dans les conteneurs.",
+      "trefwoorden": [
+        "feu de camp",
+        "feu",
+        "petit feu",
+        "faire du feu",
+        "interdiction de feu",
+        "code feu",
+        "incendie",
+        "sécheresse",
+        "feu ouvert",
+        "foyer",
+        "cendres"
+      ],
+      "gecontroleerd": "2026-12-02"
+    },
+    {
+      "id": "vuurschaal",
+      "categorie": "vuur",
+      "vraag": "Puis-je apporter ma propre vasque à feu ou mon brasero ajouré?",
+      "antwoord": "Ta propre **vasque à feu** est permise, si elle est complètement fermée en dessous et assez grande pour être utilisée en toute sécurité. Ne la pose jamais directement sur l'herbe: il faut toujours des pierres en dessous, et il y en a partout sur le camping. Les **braseros ajourés (paniers à feu)** ne sont pas autorisés.\n\nPas de vasque à feu? Pour les emplacements camping, tu peux en emprunter une chez nous, tout comme un seau pour l'eau. Les emplacements tente ont leur propre foyer fixe.",
+      "trefwoorden": [
+        "vasque à feu",
+        "brasero",
+        "panier à feu",
+        "fire pit",
+        "emprunter",
+        "propre vasque",
+        "apporter",
+        "seau",
+        "foyer"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "hout",
+      "categorie": "vuur",
+      "vraag": "Où trouver du bois pour le feu?",
+      "antwoord": "Tu peux acheter du bois de chauffage chez nous: un mélange de chêne, de hêtre et de bouleau. Nous avons aussi des copeaux d'allumage.\n\nTu peux apporter ton propre bois, à condition qu'il n'y ait pas de clous, de vis ou autres dedans. **Ramasser du bois n'est pas permis**: scier, casser ou ramasser des branches dans la forêt est interdit. Ainsi, nous protégeons ensemble la nature autour de Tro Do Way.",
+      "trefwoorden": [
+        "bois",
+        "bois de chauffage",
+        "bûches",
+        "ramasser du bois",
+        "branches",
+        "allume-feu",
+        "copeaux",
+        "acheter du bois",
+        "propre bois"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "barbecue",
+      "categorie": "vuur",
+      "vraag": "Puis-je faire un barbecue?",
+      "antwoord": "Oui, un **barbecue au gaz** est permis toute l'année. Pour un **barbecue au charbon de bois**, les mêmes règles que pour un feu de camp s'appliquent. **Les barbecues jetables sont strictement interdits.**",
+      "trefwoorden": [
+        "barbecue",
+        "bbq",
+        "griller",
+        "grillades",
+        "barbecue au gaz",
+        "charbon de bois",
+        "barbecue jetable",
+        "weber",
+        "cuisiner",
+        "réchaud"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "houtkachel",
+      "categorie": "vuur",
+      "vraag": "Puis-je utiliser un poêle à bois dans ma tente?",
+      "antwoord": "Oui, un poêle à bois dans une tente prévue pour cela est permis! Les mêmes règles que pour un feu s'appliquent.",
+      "trefwoorden": [
+        "poêle à bois",
+        "poêle de tente",
+        "poêle",
+        "camping d'hiver",
+        "chauffer",
+        "tent stove",
+        "hiver"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "gastropub-diner",
+      "categorie": "eten",
+      "vraag": "Puis-je manger chez vous?",
+      "antwoord": "Oui! Le **vendredi et le samedi soir**, tu prends place à une grande table pour un dîner convivial de trois services avec des produits locaux: planches apéritives de charcuteries et fromages de la région, puis le BBQ avec viande bio, salades, légumes et sauces maison, et un dessert. Nous mangeons ensemble et commençons pour tout le monde à **18h30**; d'autres jours ou heures ne sont pas possibles.\n\n**Adultes:** 39 €\n**Enfants de 3 à 11 ans:** 19 €\n**Enfants de moins de 3 ans:** gratuit\n\nNous tenons compte des allergènes de façon limitée. Nous ne pouvons malheureusement pas proposer de repas végétarien ou végan. Les chiens ne sont pas admis à l'intérieur. Le gastropub n'est ouvert que lorsque le camping est ouvert.\n\nPlus d'infos sur [www.trodoway.be/fr/etendrinken](https://www.trodoway.be/fr/etendrinken).",
+      "trefwoorden": [
+        "manger",
+        "dîner",
+        "diner",
+        "restaurant",
+        "gastropub",
+        "repas du soir",
+        "menu",
+        "BBQ",
+        "vendredi",
+        "samedi",
+        "grande table",
+        "végétarien",
+        "végan",
+        "allergie",
+        "allergènes",
+        "prix du dîner",
+        "prix enfant",
+        "18h30"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "restaurant-reserveren",
+      "categorie": "eten",
+      "vraag": "Dois-je réserver pour le dîner?",
+      "antwoord": "Oui, nous te le conseillons: le nombre de places est limité, et complet, c'est complet. Tu réserves via le formulaire sur [www.trodoway.be/fr/etendrinken](https://www.trodoway.be/fr/etendrinken); tu reçois ensuite une confirmation par e-mail.\n\nTu ne peux finalement pas venir? L'annulation est gratuite jusqu'à 12h00 le jour même. Si tu annules plus tard ou si tu ne viens pas, nous facturons le prix du dîner.",
+      "trefwoorden": [
+        "réserver dîner",
+        "réserver une table",
+        "réservation restaurant",
+        "place",
+        "complet",
+        "annuler dîner",
+        "no-show",
+        "formulaire"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "pannenkoeken",
+      "categorie": "eten",
+      "vraag": "Puis-je prendre le petit-déjeuner chez vous?",
+      "antwoord": "Le **samedi matin**, nous faisons des crêpes fraîches au gastropub. Pendant les vacances scolaires, aussi le **mercredi matin**. Les autres jours, tu peux commander des petits pains frais chez le boulanger (voir la question sur le pain).",
+      "trefwoorden": [
+        "petit-déjeuner",
+        "petit déjeuner",
+        "crêpes",
+        "crêpe",
+        "pancakes",
+        "samedi matin",
+        "mercredi matin",
+        "mercredi",
+        "matin",
+        "breakfast"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "brood",
+      "categorie": "eten",
+      "vraag": "Puis-je commander du pain?",
+      "antwoord": "Oui! **Du jeudi au mardi**, le boulanger apporte du pain frais au camping le matin (pas le mercredi). Remplis la liste du pain au gastropub **avant 17h30**, et ton pain t'attend le lendemain matin.",
+      "trefwoorden": [
+        "pain",
+        "petits pains",
+        "boulanger",
+        "boulangerie",
+        "commander",
+        "croissant",
+        "petit-déjeuner",
+        "liste du pain",
+        "pain frais",
+        "mercredi"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "bar",
+      "categorie": "eten",
+      "vraag": "Y a-t-il un bar?",
+      "antwoord": "Oui, dans notre bar avec terrasse, tu as le choix entre plus de 30 bières ardennaises, le café de Café Liégeois et une belle sélection de thés, cidres et vins. Le bar a aussi le wifi gratuit.\n\nPendant les vacances scolaires, le bar est ouvert de **8h30 à 12h00** et de **14h00 à 23h00**. Si le bar se vide plus tôt le soir, il nous arrive de fermer un peu plus tôt. Le **dimanche soir**, le bar est toujours fermé. En dehors des vacances, tu trouves les heures d'ouverture sur le panneau près du gastropub.",
+      "trefwoorden": [
+        "bar",
+        "boire",
+        "bière",
+        "bières",
+        "bière spéciale",
+        "terrasse",
+        "café",
+        "vin",
+        "boisson",
+        "heures d'ouverture",
+        "horaires",
+        "dimanche",
+        "fermé"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "hond",
+      "categorie": "huisregels",
+      "vraag": "Mon chien peut-il venir?",
+      "antwoord": "Oui, les chiens sont les bienvenus! **2 chiens maximum par emplacement**; indique lors de la réservation que tu viens avec un chien.\n\nBon à savoir:\n**Toujours en laisse** sur le camping.\n**Pas de promenade** pour ses besoins sur le terrain.\nPas dans le gastropub, les sanitaires ou les autres bâtiments.\nNe jamais le laisser seul sur le camping.\n\nCertaines races ne sont les bienvenues qu'après concertation (voir la question suivante).",
+      "trefwoorden": [
+        "chien",
+        "chiens",
+        "animal",
+        "animaux",
+        "animal de compagnie",
+        "chiot",
+        "laisse",
+        "tenir en laisse",
+        "promener",
+        "dog"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "hondenrassen",
+      "categorie": "huisregels",
+      "vraag": "Toutes les races de chiens sont-elles les bienvenues?",
+      "antwoord": "Ces races ne sont les bienvenues qu'après concertation. Contacte-nous donc d'abord via [info@trodoway.be](mailto:info@trodoway.be):\n\nAkita Inu, American Staffordshire Terrier, Bandog, Bull Terrier, Dogue argentin, Dogue de Bordeaux, Staffordshire Bull Terrier, Fila Brasileiro, Mâtins (toutes origines), Pitbull Terrier, Rhodesian Ridgeback, Rottweiler et Tosa Inu.",
+      "trefwoorden": [
+        "race",
+        "races",
+        "race de chien",
+        "staffordshire",
+        "staffie",
+        "amstaff",
+        "rottweiler",
+        "pitbull",
+        "mâtin",
+        "mastiff",
+        "akita",
+        "ridgeback",
+        "concertation",
+        "chien dangereux",
+        "liste"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "stilte-muziek",
+      "categorie": "huisregels",
+      "vraag": "Y a-t-il des heures de calme? Puis-je mettre de la musique?",
+      "antwoord": "Entre **23h00 et 08h00**, le camping est au calme. Bavarder tranquillement autour du feu est bien sûr permis, tant que cela ne dérange pas les autres campeurs.\n\nLa musique n'est pas autorisée: nous sommes un camping nature et nous aimons le calme.",
+      "trefwoorden": [
+        "calme",
+        "silence",
+        "heures de calme",
+        "nuit",
+        "bruit",
+        "musique",
+        "enceinte",
+        "radio",
+        "fête",
+        "tranquille",
+        "dormir"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "dagbezoekers",
+      "categorie": "huisregels",
+      "vraag": "Des amis ou de la famille peuvent-ils venir me rendre visite?",
+      "antwoord": "Oui, après concertation préalable. Fais-nous savoir à temps qui vient et quand, via [info@trodoway.be](mailto:info@trodoway.be). Un visiteur à la journée paie **2,50 € par personne**.",
+      "trefwoorden": [
+        "visite",
+        "visiteurs",
+        "visiteur",
+        "visiteur à la journée",
+        "amis",
+        "famille",
+        "passer",
+        "recevoir"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "kinderen",
+      "categorie": "huisregels",
+      "vraag": "Que dois-je savoir si je viens avec des enfants?",
+      "antwoord": "Les enfants de moins de 12 ans ne peuvent pas rester seuls sur le camping. Il y a un coin à langer dans les sanitaires, et un lit bébé et une chaise haute sont disponibles (en nombre limité).\n\nDans le ruisseau, les enfants peuvent patauger et construire des barrages.",
+      "trefwoorden": [
+        "enfants",
+        "enfant",
+        "kids",
+        "bébé",
+        "lit bébé",
+        "chaise haute",
+        "langer",
+        "table à langer",
+        "couches",
+        "famille"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "afval",
+      "categorie": "huisregels",
+      "vraag": "Où mettre mes déchets?",
+      "antwoord": "Les déchets ménagers vont dans les conteneurs à la sortie du camping. Le verre va dans la bulle à verre près des conteneurs, avec des casiers à côté pour les bouteilles de bière. Après 21h00, merci de ne plus jeter de verre. Les encombrants ne sont pas autorisés.\n\nNe laisse pas de déchets ni de restes de nourriture dehors la nuit, sinon tu auras la visite de renards et d'autres animaux. Et laisse ton emplacement propre, comme tu aimerais le trouver toi-même.",
+      "trefwoorden": [
+        "déchets",
+        "poubelle",
+        "conteneur",
+        "verre",
+        "bulle à verre",
+        "bouteilles",
+        "sac poubelle",
+        "recycler",
+        "tri",
+        "PMC",
+        "encombrants",
+        "renards"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "zwemmen",
+      "categorie": "omgeving",
+      "vraag": "Peut-on se baigner près du camping?",
+      "antwoord": "Dans le ruisseau du camping, on peut patauger et construire des barrages, mais il est trop peu profond pour nager.\n\nMaboge-Plage est à 15 minutes en voiture; tu peux y nager dans l'Ourthe.",
+      "trefwoorden": [
+        "nager",
+        "baignade",
+        "se baigner",
+        "piscine",
+        "ruisseau",
+        "rivière",
+        "Ourthe",
+        "Maboge",
+        "patauger",
+        "eau",
+        "jouer",
+        "barrages"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "wandelen-fietsen",
+      "categorie": "omgeving",
+      "vraag": "Puis-je faire de la randonnée ou du VTT au départ du camping?",
+      "antwoord": "Bien sûr! Plusieurs itinéraires de randonnée et de VTT partent directement du camping, à travers les forêts et les collines des Ardennes. Tu trouves nos préférés sur [www.trodoway.be/fr/routes](https://www.trodoway.be/fr/routes).",
+      "trefwoorden": [
+        "randonnée",
+        "promenade",
+        "marcher",
+        "VTT",
+        "vélo",
+        "itinéraire vélo",
+        "itinéraires",
+        "komoot",
+        "Chouffe",
+        "Houffalize",
+        "forêt",
+        "courir",
+        "trail"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "uitstapjes",
+      "categorie": "omgeving",
+      "vraag": "Que faire dans les environs?",
+      "antwoord": "Plein de choses! Pense aux grottes de Han, de Hotton et de Remouchamps, au Bastogne War Museum, à l'Euro Space Center, au kayak sur l'Ourthe, au château de La Roche et à une visite de brasserie chez Chouffe ou Lupulus.\n\nTu trouves nos conseils avec plus d'explications sur [www.trodoway.be/fr/avonturen](https://www.trodoway.be/fr/avonturen).",
+      "trefwoorden": [
+        "excursions",
+        "activités",
+        "que faire",
+        "à voir",
+        "sortie",
+        "grottes",
+        "Han",
+        "Bastogne",
+        "La Roche",
+        "kayak",
+        "canoë",
+        "brasserie",
+        "Chouffe",
+        "enfants",
+        "pluie"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "regen",
+      "categorie": "omgeving",
+      "vraag": "Que faire quand il pleut?",
+      "antwoord": "Tu peux alors t'installer au Plan B, notre nouvel espace: il y a une cuisine, des tables et le wifi. Le bar avec terrasse est aussi un endroit agréable pour s'abriter. Tu cherches une sortie? Regarde sur [www.trodoway.be/fr/avonturen](https://www.trodoway.be/fr/avonturen), par exemple pour les grottes des environs.",
+      "trefwoorden": [
+        "pluie",
+        "mauvais temps",
+        "pluvieux",
+        "à l'intérieur",
+        "s'abriter",
+        "plan B",
+        "cuisine",
+        "espace",
+        "couvert",
+        "froid"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "wifi-bereik",
+      "categorie": "praktisch",
+      "vraag": "Y a-t-il du wifi ou du réseau mobile?",
+      "antwoord": "Dans notre petite vallée, il n'y a (presque) **pas de réseau mobile**. Idéal pour décrocher! Tu trouves le wifi gratuit au bar et au Plan B, notre nouvel espace. Ce n'est pas de l'internet rapide.",
+      "trefwoorden": [
+        "wifi",
+        "wi-fi",
+        "internet",
+        "réseau",
+        "4G",
+        "5G",
+        "gsm",
+        "téléphone",
+        "mobile",
+        "couverture",
+        "appeler"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "werken",
+      "categorie": "praktisch",
+      "vraag": "Puis-je travailler au camping?",
+      "antwoord": "Pour être honnêtes, Tro Do Way n'est pas aménagé pour travailler. Il n'y a **pas d'internet rapide**, et on ne peut pas travailler au bar. Si tu dois quand même faire quelque chose, c'est possible uniquement au Plan B, notre nouvel espace. Ne compte pas sur les appels vidéo ni sur l'envoi de gros fichiers: ici, tu es surtout là pour décrocher.",
+      "trefwoorden": [
+        "travailler",
+        "télétravail",
+        "workation",
+        "ordinateur",
+        "portable",
+        "réunion en ligne",
+        "appel vidéo",
+        "zoom",
+        "teams",
+        "internet rapide",
+        "bureau",
+        "remote"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "koelkast",
+      "categorie": "praktisch",
+      "vraag": "Y a-t-il un frigo ou un congélateur?",
+      "antwoord": "Oui, près du bâtiment de vaisselle, il y a un frigo commun et un congélateur pour tes blocs réfrigérants.",
+      "trefwoorden": [
+        "frigo",
+        "réfrigérateur",
+        "congélateur",
+        "surgelé",
+        "blocs réfrigérants",
+        "pains de glace",
+        "glacière",
+        "glace",
+        "vaisselle"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "contact",
+      "categorie": "praktisch",
+      "vraag": "Comment vous contacter?",
+      "antwoord": "Écris-nous à [info@trodoway.be](mailto:info@trodoway.be) ou appelle le +32 61 39 52 93. Sur le camping, tu nous trouves à la réception.",
+      "trefwoorden": [
+        "contact",
+        "appeler",
+        "téléphone",
+        "numéro de téléphone",
+        "mail",
+        "e-mail",
+        "écrire",
+        "poser une question",
+        "joindre"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "maximaal-verblijf",
+      "categorie": "praktisch",
+      "vraag": "Combien de temps puis-je rester au maximum?",
+      "antwoord": "Tu peux camper chez nous au maximum 3 mois consécutifs. La résidence permanente sur le camping n'est pas autorisée.",
+      "trefwoorden": [
+        "long séjour",
+        "mois",
+        "maximum",
+        "combien de temps",
+        "saison",
+        "habiter",
+        "permanent",
+        "rester plus longtemps",
+        "prolonger"
+      ],
+      "gecontroleerd": "2026-12-01"
+    }
+  ]
+}
