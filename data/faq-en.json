@@ -5,6 +5,11 @@
   "bron": "vertaling van faq-nl.json versie 3",
   "meldingen": [
     {
+      "tekst": "New Year: we are closed from 24 to 26 December. From 27 to 30 December the bar is open every morning and evening. On Thursday 31 December there is an evening of bites in the bar: €40 per person, including a glass of bubbly at midnight. On Friday 1 and Saturday 2 January we serve a three-course dinner (soup, main course, dessert) at 18:30, at the regular dinner price (€39). We recommend booking, as the gastropub is small. Dogs are not allowed inside. More at [www.trodoway.be/en/etendrinken](https://www.trodoway.be/en/etendrinken).",
+      "van": "2026-12-02",
+      "tot": "2027-01-02"
+    },
+    {
       "tekst": "Bookings for the 2027 season are open! Choose your dates and your pitch at [www.trodoway.be/en/boeken](https://www.trodoway.be/en/boeken).",
       "tot": "2027-01-31"
     }

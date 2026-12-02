@@ -5,6 +5,11 @@
   "bron": "vertaling van faq-nl.json versie 3",
   "meldingen": [
     {
+      "tekst": "Les fêtes: du 24 au 26 décembre, nous sommes fermés. Du 27 au 30 décembre, le bar est ouvert tous les matins et tous les soirs. Le jeudi 31 décembre, soirée bouchées au bar: 40 € par personne, une coupe de bulles pour le passage à la nouvelle année comprise. Le vendredi 1er et le samedi 2 janvier, dîner trois services (soupe, plat, dessert) à 18h30, au prix habituel du dîner (39 €). Nous te conseillons de réserver, car le gastropub est petit. Les chiens ne sont pas admis à l'intérieur. Plus d'infos sur [www.trodoway.be/fr/etendrinken](https://www.trodoway.be/fr/etendrinken).",
+      "van": "2026-12-02",
+      "tot": "2027-01-02"
+    },
+    {
       "tekst": "Les réservations pour la saison 2027 sont ouvertes! Choisis tes dates et ton emplacement sur [www.trodoway.be/fr/boeken](https://www.trodoway.be/fr/boeken).",
       "tot": "2027-01-31"
     }
