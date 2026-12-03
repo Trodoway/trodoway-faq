@@ -1,6 +1,6 @@
 {
   "taal": "fr",
-  "versie": 3,
+  "versie": 4,
   "bijgewerkt": "2026-12-03",
   "bron": "vertaling van faq-nl.json versie 3",
   "meldingen": [
@@ -727,7 +727,7 @@
       "id": "gastropub-diner",
       "categorie": "eten",
       "vraag": "Puis-je manger chez vous?",
-      "antwoord": "Oui! Le **vendredi et le samedi soir**, tu prends place à une grande table pour un dîner convivial de trois services avec des produits locaux: planches apéritives de charcuteries et fromages de la région, puis le BBQ avec viande bio, salades, légumes et sauces maison, et un dessert. Nous mangeons ensemble et commençons pour tout le monde à **18h30**; d'autres jours ou heures ne sont pas possibles.\n\n**Adultes:** 39 €\n**Enfants de 3 à 11 ans:** 19 €\n**Enfants de moins de 3 ans:** gratuit\n\nNous tenons compte des allergènes de façon limitée. Nous ne pouvons malheureusement pas proposer de repas végétarien ou végan. Les chiens ne sont pas admis à l'intérieur. Le gastropub n'est ouvert que lorsque le camping est ouvert.\n\nPlus d'infos sur [www.trodoway.be/fr/etendrinken](https://www.trodoway.be/fr/etendrinken).",
+      "antwoord": "Oui! Le **vendredi et le samedi soir**, tu prends place à une grande table pour un dîner convivial de trois services avec des produits locaux: planches apéritives de charcuteries et fromages de la région, puis le BBQ avec viande bio, salades, légumes et sauces maison, et un dessert. Nous mangeons ensemble et commençons pour tout le monde à **18h30**; d'autres jours ou heures ne sont pas possibles.\n\n**Adultes:** 39 €\n**Enfants de 3 à 11 ans:** 19 €\n**Enfants de moins de 3 ans:** gratuit\n\nVégétarien, végan, sans gluten ou une allergie? C'est possible uniquement après concertation et cela dépend du menu et de l'affluence. Préviens-nous à l'avance, nous verrons ce qui est possible. Les chiens ne sont pas admis à l'intérieur. Le gastropub n'est ouvert que lorsque le camping est ouvert.\n\nPlus d'infos sur [www.trodoway.be/fr/etendrinken](https://www.trodoway.be/fr/etendrinken).",
       "trefwoorden": [
         "manger",
         "dîner",

@@ -1,6 +1,6 @@
 {
   "taal": "nl",
-  "versie": 3,
+  "versie": 4,
   "bijgewerkt": "2026-12-03",
   "meldingen": [
     {
@@ -754,7 +754,7 @@
       "id": "gastropub-diner",
       "categorie": "eten",
       "vraag": "Kan ik bij jullie eten?",
-      "antwoord": "Ja! Op **vrijdag- en zaterdagavond** schuif je aan bij één lange tafel voor een gezellig driegangendiner met lokale producten: borrelplanken met vleeswaren en kazen uit de streek, daarna de BBQ met biologisch vlees, salades, groenten en huisgemaakte dips, en een dessert. We eten samen en starten voor iedereen om **18:30**; andere dagen of tijden zijn niet mogelijk.\n\n**Volwassenen:** € 39\n**Kinderen van 3 tot en met 11 jaar:** € 19\n**Kinderen onder 3 jaar:** eten gratis mee\n\nWe houden beperkt rekening met allergenen. Vegetarisch of veganistisch eten kunnen we helaas niet aanbieden. Honden mogen niet mee naar binnen. De gastropub is alleen open als de camping open is.\n\nMeer info vind je op [www.trodoway.be/etendrinken](https://www.trodoway.be/etendrinken).",
+      "antwoord": "Ja! Op **vrijdag- en zaterdagavond** schuif je aan bij één lange tafel voor een gezellig driegangendiner met lokale producten: borrelplanken met vleeswaren en kazen uit de streek, daarna de BBQ met biologisch vlees, salades, groenten en huisgemaakte dips, en een dessert. We eten samen en starten voor iedereen om **18:30**; andere dagen of tijden zijn niet mogelijk.\n\n**Volwassenen:** € 39\n**Kinderen van 3 tot en met 11 jaar:** € 19\n**Kinderen onder 3 jaar:** eten gratis mee\n\nVegetarisch, veganistisch, glutenvrij of een allergie? Dat kan alleen in overleg en hangt af van het menu en de drukte. Laat het ons vooraf weten, dan kijken we wat mogelijk is. Honden mogen niet mee naar binnen. De gastropub is alleen open als de camping open is.\n\nMeer info vind je op [www.trodoway.be/etendrinken](https://www.trodoway.be/etendrinken).",
       "trefwoorden": [
         "eten",
         "diner",
