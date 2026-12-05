@@ -5,12 +5,12 @@
   "bron": "vertaling van faq-nl.json versie 3",
   "meldingen": [
     {
-      "tekst": "New Year: we are closed from 24 to 26 December. From 27 to 30 December the bar is open every morning and evening. On Thursday 31 December there is an evening of bites in the bar: €39 per adult, including a glass of bubbly at midnight. On Friday 1 and Saturday 2 January we serve a three-course holiday menu at 18:30 for €35 per adult: soup, duck leg or cheese fondue, and tiramisu. We recommend booking, as the gastropub is small. Dogs are not allowed inside. More at [www.trodoway.be/en/etendrinken](https://www.trodoway.be/en/etendrinken).",
+      "tekst": "New Year: we are closed from 24 to 26 December. From 27 to 30 December the bar is open every morning and evening. On Thursday 31 December there is an evening of bites in the bar: €39 per adult, including a glass of bubbly at midnight. On Friday 1 and Saturday 2 January we serve a three-course holiday menu at 18:30 for €35 per adult: soup, duck leg or cheese fondue, and tiramisu. We recommend booking, as the gastropub is small. Dogs are not allowed inside. More at [www.trodoway.be/en/food-drink](https://www.trodoway.be/en/food-drink).",
       "van": "2026-12-02",
       "tot": "2027-01-02"
     },
     {
-      "tekst": "Bookings for the 2027 season are open! Choose your dates and your pitch at [www.trodoway.be/en/boeken](https://www.trodoway.be/en/boeken).",
+      "tekst": "Bookings for the 2027 season are open! Choose your dates and your pitch at [www.trodoway.be/en/book](https://www.trodoway.be/en/book).",
       "tot": "2027-01-31"
     }
   ],
@@ -57,7 +57,7 @@
       "id": "hoe-reserveren",
       "categorie": "reserveren",
       "vraag": "How do I book a pitch?",
-      "antwoord": "Online at [www.trodoway.be/en/boeken](https://www.trodoway.be/en/boeken). Choose your dates and your camping unit, and you will immediately see which pitches are free and suitable. Then click **Send your request**.\n\nPlease note: your online booking is a **request**. We confirm every booking ourselves, by hand, after a final check that your camping unit really fits on the pitch. You only pay after our confirmation.",
+      "antwoord": "Online at [www.trodoway.be/en/book](https://www.trodoway.be/en/book). Choose your dates and your camping unit, and you will immediately see which pitches are free and suitable. Then click **Send your request**.\n\nPlease note: your online booking is a **request**. We confirm every booking ourselves, by hand, after a final check that your camping unit really fits on the pitch. You only pay after our confirmation.",
       "trefwoorden": [
         "book",
         "booking",
@@ -99,7 +99,7 @@
       "id": "reserveren-2027",
       "categorie": "reserveren",
       "vraag": "Can I already book for 2027?",
-      "antwoord": "Yes! Since 1 December you can book for the 2027 season at [www.trodoway.be/en/boeken](https://www.trodoway.be/en/boeken). You will also find the prices there.",
+      "antwoord": "Yes! Since 1 December you can book for the 2027 season at [www.trodoway.be/en/book](https://www.trodoway.be/en/book). You will also find the prices there.",
       "trefwoorden": [
         "2027",
         "next year",
@@ -116,7 +116,7 @@
       "id": "openingsperiode",
       "categorie": "reserveren",
       "vraag": "When is the campsite open?",
-      "antwoord": "That varies by season. Choose your dates at [www.trodoway.be/en/boeken](https://www.trodoway.be/en/boeken): you will immediately see whether we are open and which pitches are still free.",
+      "antwoord": "That varies by season. Choose your dates at [www.trodoway.be/en/book](https://www.trodoway.be/en/book): you will immediately see whether we are open and which pitches are still free.",
       "trefwoorden": [
         "open",
         "opening period",
@@ -155,7 +155,7 @@
       "id": "prijzen",
       "categorie": "reserveren",
       "vraag": "How much does a night cost?",
-      "antwoord": "Prices depend on the season, the school holidays and your camping unit. You see the current price as soon as you choose your dates at [www.trodoway.be/en/boeken](https://www.trodoway.be/en/boeken).",
+      "antwoord": "Prices depend on the season, the school holidays and your camping unit. You see the current price as soon as you choose your dates at [www.trodoway.be/en/book](https://www.trodoway.be/en/book).",
       "trefwoorden": [
         "price",
         "prices",
@@ -394,7 +394,7 @@
       "id": "tentplek-kampeerplek",
       "categorie": "plekken",
       "vraag": "What is the difference between a tent pitch and a camping pitch?",
-      "antwoord": "**Tent pitch:** grass, 6 A electricity and a fixed fireplace of its own. No car on the pitch: you park within walking distance and borrow a wheelbarrow for your belongings. Also suitable for larger tents. All tent pitches are right by the stream. The new tent pitches 51 to 56 can be booked from 1 June 2027.\n\n**Camping pitch:** suitable for tents, cars, roof tents, motorhomes, folding campers and caravans. Firm natural ground of small stones or forest soil, 6 A electricity and a fireplace of its own. Motorhomes and caravans up to 6.5 metres.\n\nSee all pitches at [www.trodoway.be/en/boeken](https://www.trodoway.be/en/boeken).",
+      "antwoord": "**Tent pitch:** grass, 6 A electricity and a fixed fireplace of its own. No car on the pitch: you park within walking distance and borrow a wheelbarrow for your belongings. Also suitable for larger tents. All tent pitches are right by the stream. The new tent pitches 51 to 56 can be booked from 1 June 2027.\n\n**Camping pitch:** suitable for tents, cars, roof tents, motorhomes, folding campers and caravans. Firm natural ground of small stones or forest soil, 6 A electricity and a fireplace of its own. Motorhomes and caravans up to 6.5 metres.\n\nSee all pitches at [www.trodoway.be/en/book](https://www.trodoway.be/en/book).",
       "trefwoorden": [
         "tent pitch",
         "camping pitch",
@@ -733,7 +733,7 @@
       "id": "gastropub-diner",
       "categorie": "eten",
       "vraag": "Can I eat at the campsite?",
-      "antwoord": "Yes! On **Friday and Saturday evenings** you join one long table for a convivial three-course dinner with local produce: sharing boards with cold cuts and cheeses from the region, then the BBQ with organic meat, salads, vegetables and homemade dips, and a dessert. We eat together and start at **18:30** for everyone; other days or times are not possible.\n\n**Adults:** €39\n**Children aged 3 to 11:** €19\n**Children under 3:** eat for free\n\nVegetarian, vegan, gluten-free or an allergy? That is only possible by arrangement and depends on the menu and how busy we are. Let us know in advance and we will see what we can do. Dogs are not allowed inside. The gastropub is only open when the campsite is open.\n\nMore information at [www.trodoway.be/en/etendrinken](https://www.trodoway.be/en/etendrinken).",
+      "antwoord": "Yes! On **Friday and Saturday evenings** you join one long table for a convivial three-course dinner with local produce: sharing boards with cold cuts and cheeses from the region, then the BBQ with organic meat, salads, vegetables and homemade dips, and a dessert. We eat together and start at **18:30** for everyone; other days or times are not possible.\n\n**Adults:** €39\n**Children aged 3 to 11:** €19\n**Children under 3:** eat for free\n\nVegetarian, vegan, gluten-free or an allergy? That is only possible by arrangement and depends on the menu and how busy we are. Let us know in advance and we will see what we can do. Dogs are not allowed inside. The gastropub is only open when the campsite is open.\n\nMore information at [www.trodoway.be/en/food-drink](https://www.trodoway.be/en/food-drink).",
       "trefwoorden": [
         "eat",
         "dinner",
@@ -759,7 +759,7 @@
       "id": "restaurant-reserveren",
       "categorie": "eten",
       "vraag": "Do I need to book for dinner?",
-      "antwoord": "Yes, we recommend it: there are only a limited number of places, and full is full. You book via the form at [www.trodoway.be/en/etendrinken](https://www.trodoway.be/en/etendrinken); you will receive a confirmation from us by email.\n\nCan't make it after all? Cancelling is free until 12:00 on the day itself. If you cancel later or don't show up, we charge the price of the dinner.",
+      "antwoord": "Yes, we recommend it: there are only a limited number of places, and full is full. You book via the form at [www.trodoway.be/en/food-drink](https://www.trodoway.be/en/food-drink); you will receive a confirmation from us by email.\n\nCan't make it after all? Cancelling is free until 12:00 on the day itself. If you cancel later or don't show up, we charge the price of the dinner.",
       "trefwoorden": [
         "book dinner",
         "book a table",
@@ -984,7 +984,7 @@
       "id": "wandelen-fietsen",
       "categorie": "omgeving",
       "vraag": "Can I hike or mountain bike from the campsite?",
-      "antwoord": "Definitely! Several hiking and mountain bike routes start right at the campsite, through the forests and hills of the Ardennes. You will find our favourites at [www.trodoway.be/en/routes](https://www.trodoway.be/en/routes).",
+      "antwoord": "Definitely! Several hiking and mountain bike routes start right at the campsite, through the forests and hills of the Ardennes. You will find our favourites at [www.trodoway.be/en/hiking-mtb](https://www.trodoway.be/en/hiking-mtb).",
       "trefwoorden": [
         "hiking",
         "hike",
@@ -1008,7 +1008,7 @@
       "id": "uitstapjes",
       "categorie": "omgeving",
       "vraag": "What is there to do in the area?",
-      "antwoord": "Plenty! Think of the caves of Han, Hotton and Remouchamps, the Bastogne War Museum, the Euro Space Center, kayaking on the Ourthe, the castle of La Roche and a brewery visit at Chouffe or Lupulus.\n\nYou will find our tips by theme (nature, castles, towns, caves, breweries and more) under [Days out](https://www.trodoway.be/en/uitstappen).",
+      "antwoord": "Plenty! Think of the caves of Han, Hotton and Remouchamps, the Bastogne War Museum, the Euro Space Center, kayaking on the Ourthe, the castle of La Roche and a brewery visit at Chouffe or Lupulus.\n\nYou will find our tips by theme (nature, castles, towns, caves, breweries and more) under [Days out](https://www.trodoway.be/en/days-out).",
       "trefwoorden": [
         "day trips",
         "activities",
@@ -1033,7 +1033,7 @@
       "id": "regen",
       "categorie": "omgeving",
       "vraag": "What do we do when it rains?",
-      "antwoord": "Then join us in Plan B, our new space: it has a kitchen, tables and wifi. The bar with terrace is also a nice place to shelter. Looking for a day out? Have a look at [Action & discovery](https://www.trodoway.be/en/uitstappen?filter=actie-ontdekking), for example for the caves nearby.",
+      "antwoord": "Then join us in Plan B, our new space: it has a kitchen, tables and wifi. The bar with terrace is also a nice place to shelter. Looking for a day out? Have a look at [Action & discovery](https://www.trodoway.be/en/days-out?filter=actie-ontdekking), for example for the caves nearby.",
       "trefwoorden": [
         "rain",
         "bad weather",

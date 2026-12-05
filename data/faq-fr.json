@@ -5,12 +5,12 @@
   "bron": "vertaling van faq-nl.json versie 3",
   "meldingen": [
     {
-      "tekst": "Les fêtes: du 24 au 26 décembre, nous sommes fermés. Du 27 au 30 décembre, le bar est ouvert tous les matins et tous les soirs. Le jeudi 31 décembre, soirée bouchées au bar: 39 € par adulte, une coupe de bulles pour le passage à la nouvelle année comprise. Le vendredi 1er et le samedi 2 janvier, menu des fêtes en trois services à 18h30, pour 35 € par adulte: soupe, cuisse de canard ou fondue au fromage, et tiramisu. Nous te conseillons de réserver, car le gastropub est petit. Les chiens ne sont pas admis à l'intérieur. Plus d'infos sur [www.trodoway.be/fr/etendrinken](https://www.trodoway.be/fr/etendrinken).",
+      "tekst": "Les fêtes: du 24 au 26 décembre, nous sommes fermés. Du 27 au 30 décembre, le bar est ouvert tous les matins et tous les soirs. Le jeudi 31 décembre, soirée bouchées au bar: 39 € par adulte, une coupe de bulles pour le passage à la nouvelle année comprise. Le vendredi 1er et le samedi 2 janvier, menu des fêtes en trois services à 18h30, pour 35 € par adulte: soupe, cuisse de canard ou fondue au fromage, et tiramisu. Nous te conseillons de réserver, car le gastropub est petit. Les chiens ne sont pas admis à l'intérieur. Plus d'infos sur [www.trodoway.be/fr/manger-boire](https://www.trodoway.be/fr/manger-boire).",
       "van": "2026-12-02",
       "tot": "2027-01-02"
     },
     {
-      "tekst": "Les réservations pour la saison 2027 sont ouvertes! Choisis tes dates et ton emplacement sur [www.trodoway.be/fr/boeken](https://www.trodoway.be/fr/boeken).",
+      "tekst": "Les réservations pour la saison 2027 sont ouvertes! Choisis tes dates et ton emplacement sur [www.trodoway.be/fr/reserver](https://www.trodoway.be/fr/reserver).",
       "tot": "2027-01-31"
     }
   ],
@@ -57,7 +57,7 @@
       "id": "hoe-reserveren",
       "categorie": "reserveren",
       "vraag": "Comment réserver un emplacement?",
-      "antwoord": "En ligne, via [www.trodoway.be/fr/boeken](https://www.trodoway.be/fr/boeken). Choisis tes dates et ton matériel de camping: tu vois tout de suite quels emplacements sont libres et adaptés. Clique ensuite sur **Envoyer ta demande**.\n\nAttention: ta réservation en ligne est une **demande**. Nous confirmons chaque réservation nous-mêmes, à la main, après avoir vérifié une dernière fois que ton matériel de camping tient bien sur l'emplacement. Tu ne paies qu'après notre confirmation.",
+      "antwoord": "En ligne, via [www.trodoway.be/fr/reserver](https://www.trodoway.be/fr/reserver). Choisis tes dates et ton matériel de camping: tu vois tout de suite quels emplacements sont libres et adaptés. Clique ensuite sur **Envoyer ta demande**.\n\nAttention: ta réservation en ligne est une **demande**. Nous confirmons chaque réservation nous-mêmes, à la main, après avoir vérifié une dernière fois que ton matériel de camping tient bien sur l'emplacement. Tu ne paies qu'après notre confirmation.",
       "trefwoorden": [
         "réserver",
         "réservation",
@@ -101,7 +101,7 @@
       "id": "reserveren-2027",
       "categorie": "reserveren",
       "vraag": "Puis-je déjà réserver pour 2027?",
-      "antwoord": "Oui! Depuis le 1er décembre, tu peux réserver pour la saison 2027 via [www.trodoway.be/fr/boeken](https://www.trodoway.be/fr/boeken). Tu y trouves aussi les prix.",
+      "antwoord": "Oui! Depuis le 1er décembre, tu peux réserver pour la saison 2027 via [www.trodoway.be/fr/reserver](https://www.trodoway.be/fr/reserver). Tu y trouves aussi les prix.",
       "trefwoorden": [
         "2027",
         "l'année prochaine",
@@ -118,7 +118,7 @@
       "id": "openingsperiode",
       "categorie": "reserveren",
       "vraag": "Quand le camping est-il ouvert?",
-      "antwoord": "Cela dépend de la saison. Choisis tes dates sur [www.trodoway.be/fr/boeken](https://www.trodoway.be/fr/boeken): tu vois tout de suite si nous sommes ouverts et quels emplacements sont encore libres.",
+      "antwoord": "Cela dépend de la saison. Choisis tes dates sur [www.trodoway.be/fr/reserver](https://www.trodoway.be/fr/reserver): tu vois tout de suite si nous sommes ouverts et quels emplacements sont encore libres.",
       "trefwoorden": [
         "ouvert",
         "ouverture",
@@ -156,7 +156,7 @@
       "id": "prijzen",
       "categorie": "reserveren",
       "vraag": "Combien coûte une nuit?",
-      "antwoord": "Les prix dépendent de la saison, des vacances et de ton matériel de camping. Tu vois le prix actuel dès que tu choisis tes dates sur [www.trodoway.be/fr/boeken](https://www.trodoway.be/fr/boeken).",
+      "antwoord": "Les prix dépendent de la saison, des vacances et de ton matériel de camping. Tu vois le prix actuel dès que tu choisis tes dates sur [www.trodoway.be/fr/reserver](https://www.trodoway.be/fr/reserver).",
       "trefwoorden": [
         "prix",
         "tarif",
@@ -175,7 +175,7 @@
       "id": "optie",
       "categorie": "reserveren",
       "vraag": "Puis-je prendre une option sur un emplacement?",
-      "antwoord": "Non, malheureusement, il n'est pas possible de prendre une option. Tu peux par contre annuler une réservation jusqu'à 30 jours avant l'arrivée, moins 10 € de frais administratifs (que nous ne retenons que si nous remboursons quelque chose). Tout figure dans nos [conditions générales](https://www.trodoway.be/fr/terms).",
+      "antwoord": "Non, malheureusement, il n'est pas possible de prendre une option. Tu peux par contre annuler une réservation jusqu'à 30 jours avant l'arrivée, moins 10 € de frais administratifs (que nous ne retenons que si nous remboursons quelque chose). Tout figure dans nos [conditions générales](https://www.trodoway.be/fr/conditions).",
       "trefwoorden": [
         "option",
         "réserver sans payer",
@@ -190,7 +190,7 @@
       "id": "annuleren",
       "categorie": "reserveren",
       "vraag": "Que se passe-t-il si je dois annuler?",
-      "antwoord": "Tu annules par e-mail à [info@trodoway.be](mailto:info@trodoway.be). C'est la date à laquelle nous recevons ton e-mail qui compte.\n\n**Si tu annules jusqu'à 30 jours avant l'arrivée**, nous te remboursons le montant payé, moins 10 € de frais administratifs. Ces 10 € ne sont retenus que si nous remboursons quelque chose.\n\n**Si tu annules moins de 30 jours avant l'arrivée**, nous ne remboursons malheureusement rien. Si tu pars plus tôt que prévu, le montant total de la période réservée reste dû.\n\nConseil: souscris une assurance annulation pour les imprévus.\n\nSi c'est nous qui devons annuler à cause de circonstances imprévues, tu récupères le montant total payé dans les 14 jours, ou nous cherchons ensemble une autre date. Tout figure dans nos [conditions générales](https://www.trodoway.be/fr/terms).",
+      "antwoord": "Tu annules par e-mail à [info@trodoway.be](mailto:info@trodoway.be). C'est la date à laquelle nous recevons ton e-mail qui compte.\n\n**Si tu annules jusqu'à 30 jours avant l'arrivée**, nous te remboursons le montant payé, moins 10 € de frais administratifs. Ces 10 € ne sont retenus que si nous remboursons quelque chose.\n\n**Si tu annules moins de 30 jours avant l'arrivée**, nous ne remboursons malheureusement rien. Si tu pars plus tôt que prévu, le montant total de la période réservée reste dû.\n\nConseil: souscris une assurance annulation pour les imprévus.\n\nSi c'est nous qui devons annuler à cause de circonstances imprévues, tu récupères le montant total payé dans les 14 jours, ou nous cherchons ensemble une autre date. Tout figure dans nos [conditions générales](https://www.trodoway.be/fr/conditions).",
       "trefwoorden": [
         "annuler",
         "annulation",
@@ -394,7 +394,7 @@
       "id": "tentplek-kampeerplek",
       "categorie": "plekken",
       "vraag": "Quelle est la différence entre un emplacement tente et un emplacement camping?",
-      "antwoord": "**Emplacement tente:** sol en herbe, électricité 6 A et un foyer fixe. Pas de voiture sur l'emplacement: tu te gares à distance de marche et tu empruntes une brouette pour tes affaires. Convient aussi aux grandes tentes. Tous les emplacements tente sont directement au bord du ruisseau. Les nouveaux emplacements tente 51 à 56 sont réservables à partir du 1er juin 2027.\n\n**Emplacement camping:** pour tentes, voitures, tentes de toit, camping-cars, tentes-caravanes et caravanes. Un sol naturel stable de gravillons ou de terre forestière, électricité 6 A et un foyer. Camping-cars et caravanes jusqu'à 6,5 mètres.\n\nDécouvre tous les emplacements sur [www.trodoway.be/fr/boeken](https://www.trodoway.be/fr/boeken).",
+      "antwoord": "**Emplacement tente:** sol en herbe, électricité 6 A et un foyer fixe. Pas de voiture sur l'emplacement: tu te gares à distance de marche et tu empruntes une brouette pour tes affaires. Convient aussi aux grandes tentes. Tous les emplacements tente sont directement au bord du ruisseau. Les nouveaux emplacements tente 51 à 56 sont réservables à partir du 1er juin 2027.\n\n**Emplacement camping:** pour tentes, voitures, tentes de toit, camping-cars, tentes-caravanes et caravanes. Un sol naturel stable de gravillons ou de terre forestière, électricité 6 A et un foyer. Camping-cars et caravanes jusqu'à 6,5 mètres.\n\nDécouvre tous les emplacements sur [www.trodoway.be/fr/reserver](https://www.trodoway.be/fr/reserver).",
       "trefwoorden": [
         "emplacement tente",
         "emplacement camping",
@@ -727,7 +727,7 @@
       "id": "gastropub-diner",
       "categorie": "eten",
       "vraag": "Puis-je manger chez vous?",
-      "antwoord": "Oui! Le **vendredi et le samedi soir**, tu prends place à une grande table pour un dîner convivial de trois services avec des produits locaux: planches apéritives de charcuteries et fromages de la région, puis le BBQ avec viande bio, salades, légumes et sauces maison, et un dessert. Nous mangeons ensemble et commençons pour tout le monde à **18h30**; d'autres jours ou heures ne sont pas possibles.\n\n**Adultes:** 39 €\n**Enfants de 3 à 11 ans:** 19 €\n**Enfants de moins de 3 ans:** gratuit\n\nVégétarien, végan, sans gluten ou une allergie? C'est possible uniquement après concertation et cela dépend du menu et de l'affluence. Préviens-nous à l'avance, nous verrons ce qui est possible. Les chiens ne sont pas admis à l'intérieur. Le gastropub n'est ouvert que lorsque le camping est ouvert.\n\nPlus d'infos sur [www.trodoway.be/fr/etendrinken](https://www.trodoway.be/fr/etendrinken).",
+      "antwoord": "Oui! Le **vendredi et le samedi soir**, tu prends place à une grande table pour un dîner convivial de trois services avec des produits locaux: planches apéritives de charcuteries et fromages de la région, puis le BBQ avec viande bio, salades, légumes et sauces maison, et un dessert. Nous mangeons ensemble et commençons pour tout le monde à **18h30**; d'autres jours ou heures ne sont pas possibles.\n\n**Adultes:** 39 €\n**Enfants de 3 à 11 ans:** 19 €\n**Enfants de moins de 3 ans:** gratuit\n\nVégétarien, végan, sans gluten ou une allergie? C'est possible uniquement après concertation et cela dépend du menu et de l'affluence. Préviens-nous à l'avance, nous verrons ce qui est possible. Les chiens ne sont pas admis à l'intérieur. Le gastropub n'est ouvert que lorsque le camping est ouvert.\n\nPlus d'infos sur [www.trodoway.be/fr/manger-boire](https://www.trodoway.be/fr/manger-boire).",
       "trefwoorden": [
         "manger",
         "dîner",
@@ -754,7 +754,7 @@
       "id": "restaurant-reserveren",
       "categorie": "eten",
       "vraag": "Dois-je réserver pour le dîner?",
-      "antwoord": "Oui, nous te le conseillons: le nombre de places est limité, et complet, c'est complet. Tu réserves via le formulaire sur [www.trodoway.be/fr/etendrinken](https://www.trodoway.be/fr/etendrinken); tu reçois ensuite une confirmation par e-mail.\n\nTu ne peux finalement pas venir? L'annulation est gratuite jusqu'à 12h00 le jour même. Si tu annules plus tard ou si tu ne viens pas, nous facturons le prix du dîner.",
+      "antwoord": "Oui, nous te le conseillons: le nombre de places est limité, et complet, c'est complet. Tu réserves via le formulaire sur [www.trodoway.be/fr/manger-boire](https://www.trodoway.be/fr/manger-boire); tu reçois ensuite une confirmation par e-mail.\n\nTu ne peux finalement pas venir? L'annulation est gratuite jusqu'à 12h00 le jour même. Si tu annules plus tard ou si tu ne viens pas, nous facturons le prix du dîner.",
       "trefwoorden": [
         "réserver dîner",
         "réserver une table",
@@ -972,7 +972,7 @@
       "id": "wandelen-fietsen",
       "categorie": "omgeving",
       "vraag": "Puis-je faire de la randonnée ou du VTT au départ du camping?",
-      "antwoord": "Bien sûr! Plusieurs itinéraires de randonnée et de VTT partent directement du camping, à travers les forêts et les collines des Ardennes. Tu trouves nos préférés sur [www.trodoway.be/fr/routes](https://www.trodoway.be/fr/routes).",
+      "antwoord": "Bien sûr! Plusieurs itinéraires de randonnée et de VTT partent directement du camping, à travers les forêts et les collines des Ardennes. Tu trouves nos préférés sur [www.trodoway.be/fr/randonnee-vtt](https://www.trodoway.be/fr/randonnee-vtt).",
       "trefwoorden": [
         "randonnée",
         "promenade",
@@ -994,7 +994,7 @@
       "id": "uitstapjes",
       "categorie": "omgeving",
       "vraag": "Que faire dans les environs?",
-      "antwoord": "Plein de choses! Pense aux grottes de Han, de Hotton et de Remouchamps, au Bastogne War Museum, à l'Euro Space Center, au kayak sur l'Ourthe, au château de La Roche et à une visite de brasserie chez Chouffe ou Lupulus.\n\nTu trouves nos conseils par thème (nature, châteaux, villes, grottes, brasseries…) sous [Excursions](https://www.trodoway.be/fr/uitstappen).",
+      "antwoord": "Plein de choses! Pense aux grottes de Han, de Hotton et de Remouchamps, au Bastogne War Museum, à l'Euro Space Center, au kayak sur l'Ourthe, au château de La Roche et à une visite de brasserie chez Chouffe ou Lupulus.\n\nTu trouves nos conseils par thème (nature, châteaux, villes, grottes, brasseries…) sous [Excursions](https://www.trodoway.be/fr/excursions).",
       "trefwoorden": [
         "excursions",
         "activités",
@@ -1018,7 +1018,7 @@
       "id": "regen",
       "categorie": "omgeving",
       "vraag": "Que faire quand il pleut?",
-      "antwoord": "Tu peux alors t'installer au Plan B, notre nouvel espace: il y a une cuisine, des tables et le wifi. Le bar avec terrasse est aussi un endroit agréable pour s'abriter. Tu cherches une sortie? Regarde dans [Action & découverte](https://www.trodoway.be/fr/uitstappen?filter=actie-ontdekking), par exemple pour les grottes des environs.",
+      "antwoord": "Tu peux alors t'installer au Plan B, notre nouvel espace: il y a une cuisine, des tables et le wifi. Le bar avec terrasse est aussi un endroit agréable pour s'abriter. Tu cherches une sortie? Regarde dans [Action & découverte](https://www.trodoway.be/fr/excursions?filter=actie-ontdekking), par exemple pour les grottes des environs.",
       "trefwoorden": [
         "pluie",
         "mauvais temps",

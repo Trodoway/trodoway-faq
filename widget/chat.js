@@ -6,10 +6,11 @@
 (function () {
   var F = window.TDWFaq;
   if (!F || window.TDWChat) return;
-  /* Boekpagina (/boeken, /fr/boeken, /en/boeken, /de/boeken): op mobiel geen bolletje (besluit Daniel 1-12-2026).
+  /* Boekpagina (/boeken, /fr/reserver, /en/book, /de/buchen; oude /fr/boeken e.d. blijven herkend): op mobiel geen bolletje (besluit Daniel 1-12-2026).
+     Adressen per taal sinds 5-12-2026 (src/data/adressen.mjs van de site).
      Klein scherm = venster < 768 px of toestel waarvan de korte zijde < 768 px is (dus ook niet na draaien naar liggend).
      Op desktop wel; wordt het venster daar smaller dan 768 px, dan verbergt de CSS hieronder het bolletje. */
-  var boek = /^\/(?:[a-z]{2}(?:_[A-Z]{2})?\/)?boeken\/?$/.test(location.pathname);
+  var boek = /^\/(?:[a-z]{2}(?:_[A-Z]{2})?\/)?(?:boeken|reserver|book|buchen)\/?$/.test(location.pathname);
   if (boek && (window.innerWidth < 768 || Math.min(screen.width || 9999, screen.height || 9999) < 768)) return;
   window.TDWChat = 1;
   var l = F.taal(null), C = F.CFG, t = function (k) { return F.t(l, k); }, esc = F.esc;
