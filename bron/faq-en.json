@@ -569,7 +569,7 @@
       "id": "douches",
       "categorie": "voorzieningen",
       "vraag": "How do the showers work?",
-      "antwoord": "Our sanitary facilities are heated. The showers work with tokens: **€1 = 5 minutes of hot water**. That way we use our precious spring water sparingly.",
+      "antwoord": "Our sanitary facilities are heated. The showers work with tokens: **€1 = 5 minutes of hot water**. That way we use the precious water from our own sources sparingly.",
       "trefwoorden": [
         "shower",
         "showers",
@@ -589,7 +589,7 @@
       "id": "drinkwater",
       "categorie": "voorzieningen",
       "vraag": "Is the water drinkable?",
-      "antwoord": "Our water is spring water from a natural spring. It is filtered and tested every month, but it is **not officially approved drinking water**. So use it at your own discretion.\n\nThe water is collected in a reservoir and is not unlimited: please use it sparingly. Washing cars is not allowed.",
+      "antwoord": "Our water comes from our own surface water sources. We treat it ourselves with a particle filter, a UV filter and a little chlorine, and an accredited lab tests it regularly. Even so, it is **not official drinking water**. So use it at your own discretion.\n\nThe water is collected in a reservoir and is not unlimited: please use it sparingly. Washing cars is not allowed.",
       "trefwoorden": [
         "drinking water",
         "water",

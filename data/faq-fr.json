@@ -565,7 +565,7 @@
       "id": "douches",
       "categorie": "voorzieningen",
       "vraag": "Comment fonctionnent les douches?",
-      "antwoord": "Nos sanitaires sont chauffés. Les douches fonctionnent avec des jetons: **1 € = 5 minutes d'eau chaude**. Ainsi, nous utilisons notre précieuse eau de source avec parcimonie.",
+      "antwoord": "Nos sanitaires sont chauffés. Les douches fonctionnent avec des jetons: **1 € = 5 minutes d'eau chaude**. Ainsi, nous utilisons avec parcimonie la précieuse eau de nos propres sources.",
       "trefwoorden": [
         "douche",
         "douches",
@@ -584,7 +584,7 @@
       "id": "drinkwater",
       "categorie": "voorzieningen",
       "vraag": "L'eau est-elle potable?",
-      "antwoord": "Notre eau est de l'eau de source, issue d'une source naturelle. Elle est filtrée et testée chaque mois, mais ce n'est **pas de l'eau potable officiellement reconnue**. Utilise-la donc à ta propre appréciation.\n\nL'eau est recueillie dans un réservoir et n'est pas illimitée: utilise-la avec parcimonie. Le lavage des voitures n'est pas autorisé.",
+      "antwoord": "Notre eau provient de nos propres sources de surface. Nous la traitons nous-mêmes avec un filtre à particules, un filtre UV et un peu de chlore, et un laboratoire agréé la contrôle régulièrement. Ce n'est pourtant **pas de l'eau potable officielle**. Utilise-la donc à ta propre appréciation.\n\nL'eau est recueillie dans un réservoir et n'est pas illimitée: utilise-la avec parcimonie. Le lavage des voitures n'est pas autorisé.",
       "trefwoorden": [
         "eau potable",
         "eau",
