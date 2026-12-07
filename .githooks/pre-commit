@@ -1,0 +1,7 @@
+#!/bin/sh
+# Weigert een commit als data/ niet uit bron/ gebouwd is of als het stroomtarief verschilt van het boekingssysteem.
+# Eenmalig aanzetten per clone: git config core.hooksPath .githooks
+node tools/bouw-faq.mjs --check || {
+  echo "Commit geweigerd: draai 'node tools/bouw-faq.mjs' (en zet instellingen.json gelijk aan regels.js)."
+  exit 1
+}

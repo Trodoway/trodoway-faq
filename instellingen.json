@@ -1,0 +1,4 @@
+{
+  "_uitleg": "Getallen die in de FAQ-teksten terugkomen. stroom_kwh = tarief per extra kWh boven 3 kWh/nacht; moet gelijk zijn aan energie_tarief_kwh in website/boeking/worker/src/regels.js (STANDAARD). Zie LEESMIJ.md.",
+  "stroom_kwh": "0.6"
+}

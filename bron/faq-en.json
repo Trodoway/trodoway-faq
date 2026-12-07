@@ -1,0 +1,1150 @@
+{
+  "taal": "en",
+  "versie": 4,
+  "bijgewerkt": "2026-12-03",
+  "bron": "vertaling van faq-nl.json versie 3",
+  "meldingen": [
+    {
+      "tekst": "New Year: we are closed from 24 to 26 December. From 27 to 30 December the bar is open every morning and evening. On Thursday 31 December there is an evening of bites in the bar: €39 per adult, including a glass of bubbly at midnight. On Friday 1 and Saturday 2 January we serve a three-course holiday menu at 18:30 for €35 per adult: soup, duck leg or cheese fondue, and tiramisu. We recommend booking, as the gastropub is small. Dogs are not allowed inside. More at [www.trodoway.be/en/food-drink](https://www.trodoway.be/en/food-drink).",
+      "van": "2026-12-02",
+      "tot": "2027-01-02"
+    },
+    {
+      "tekst": "Bookings for the 2027 season are open! Choose your dates and your pitch at [www.trodoway.be/en/book](https://www.trodoway.be/en/book).",
+      "tot": "2027-01-31"
+    }
+  ],
+  "categorieen": [
+    {
+      "id": "reserveren",
+      "titel": "Booking & cancellation"
+    },
+    {
+      "id": "aankomst",
+      "titel": "Arrival & departure"
+    },
+    {
+      "id": "plekken",
+      "titel": "Pitches & camping units"
+    },
+    {
+      "id": "voorzieningen",
+      "titel": "Electricity, water & facilities"
+    },
+    {
+      "id": "vuur",
+      "titel": "Fire & barbecue"
+    },
+    {
+      "id": "eten",
+      "titel": "Gastropub & bread"
+    },
+    {
+      "id": "huisregels",
+      "titel": "Dogs & house rules"
+    },
+    {
+      "id": "omgeving",
+      "titel": "Surroundings & activities"
+    },
+    {
+      "id": "praktisch",
+      "titel": "Practical"
+    }
+  ],
+  "vragen": [
+    {
+      "id": "hoe-reserveren",
+      "categorie": "reserveren",
+      "vraag": "How do I book a pitch?",
+      "antwoord": "Online at [www.trodoway.be/en/book](https://www.trodoway.be/en/book). Choose your dates and your camping unit, and you will immediately see which pitches are free and suitable. Then click **Send your request**.\n\nPlease note: your online booking is a **request**. We confirm every booking ourselves, by hand, after a final check that your camping unit really fits on the pitch. You only pay after our confirmation.",
+      "trefwoorden": [
+        "book",
+        "booking",
+        "reserve",
+        "reservation",
+        "request",
+        "book a pitch",
+        "how to book",
+        "online",
+        "reservaton"
+      ],
+      "gecontroleerd": "2026-12-02"
+    },
+    {
+      "id": "boeking-bevestigd",
+      "categorie": "reserveren",
+      "vraag": "When is my booking final?",
+      "antwoord": "We check every request by hand, so we know for sure that your camping unit fits on the pitch. You then receive an email from us with the confirmation and a payment request. So you only pay after our confirmation.\n\nIf the total is €300 or less, you pay everything at once. If it is more than €300, you pay half within 3 days of our confirmation and the other half no later than one month before your arrival.\n\nYour booking is **final as soon as we have received your payment** (if you pay in two instalments: as soon as the first half has arrived).\n\nNothing received? Have a look in your spam folder: especially with Hotmail and Outlook addresses, that email sometimes ends up there.",
+      "trefwoorden": [
+        "confirmation",
+        "confirmed",
+        "final",
+        "definite",
+        "payment request",
+        "pay",
+        "payment",
+        "no email",
+        "spam",
+        "hotmail",
+        "outlook",
+        "deposit",
+        "instalments",
+        "half",
+        "when to pay"
+      ],
+      "gecontroleerd": "2026-12-02"
+    },
+    {
+      "id": "reserveren-2027",
+      "categorie": "reserveren",
+      "vraag": "Can I already book for 2027?",
+      "antwoord": "Yes! Since 1 December you can book for the 2027 season at [www.trodoway.be/en/book](https://www.trodoway.be/en/book). You will also find the prices there.",
+      "trefwoorden": [
+        "2027",
+        "next year",
+        "next season",
+        "new season",
+        "early booking",
+        "book already",
+        "summer 2027",
+        "when can I book"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "openingsperiode",
+      "categorie": "reserveren",
+      "vraag": "When is the campsite open?",
+      "antwoord": "That varies by season. Choose your dates at [www.trodoway.be/en/book](https://www.trodoway.be/en/book): you will immediately see whether we are open and which pitches are still free.",
+      "trefwoorden": [
+        "open",
+        "opening period",
+        "opening times",
+        "season",
+        "start of season",
+        "closed",
+        "winter",
+        "winter camping",
+        "December",
+        "Christmas holidays",
+        "when open",
+        "all year"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "plek-kiezen",
+      "categorie": "reserveren",
+      "vraag": "Can I choose my own pitch?",
+      "antwoord": "Yes. When booking online you choose your own pitch, because no two pitches are the same: by the stream, in the shade or in the sun. You can also let us pick a nice pitch for you.\n\nWould you prefer a different pitch after booking? Email us which pitch you would like, and we will see whether we can change it.\n\nGood to know: the pitch numbering has recently changed, so on older photos the signs may still show a different number.",
+      "trefwoorden": [
+        "choose pitch",
+        "choose",
+        "same pitch",
+        "other pitch",
+        "change pitch",
+        "pitch number",
+        "number",
+        "favourite pitch",
+        "favorite pitch"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "prijzen",
+      "categorie": "reserveren",
+      "vraag": "How much does a night cost?",
+      "antwoord": "Prices depend on the season, the school holidays and your camping unit. You see the current price as soon as you choose your dates at [www.trodoway.be/en/book](https://www.trodoway.be/en/book).",
+      "trefwoorden": [
+        "price",
+        "prices",
+        "rate",
+        "rates",
+        "cost",
+        "costs",
+        "how much",
+        "pay",
+        "per night",
+        "cheap",
+        "expensive",
+        "discount"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "optie",
+      "categorie": "reserveren",
+      "vraag": "Can I put a pitch on hold?",
+      "antwoord": "No, unfortunately it is not possible to place an option. You can, however, cancel a booking up to 30 days before arrival, minus a €10 administration fee (which we only keep if we refund something). Everything is in our [terms and conditions](https://www.trodoway.be/en/terms).",
+      "trefwoorden": [
+        "option",
+        "hold",
+        "on hold",
+        "reserve without paying",
+        "provisional",
+        "keep a pitch"
+      ],
+      "gecontroleerd": "2026-12-02"
+    },
+    {
+      "id": "annuleren",
+      "categorie": "reserveren",
+      "vraag": "What if I have to cancel?",
+      "antwoord": "You cancel by email to [info@trodoway.be](mailto:info@trodoway.be). The date on which we receive your email counts.\n\n**If you cancel up to 30 days before arrival**, we refund the amount paid, minus a €10 administration fee. We only keep the €10 if we refund something.\n\n**If you cancel less than 30 days before arrival**, unfortunately we refund nothing. If you leave earlier than planned, the full amount for the booked period remains due.\n\nTip: take out cancellation insurance for unforeseen circumstances.\n\nIf we have to cancel due to unforeseen circumstances, you get the full amount paid back within 14 days, or we find another date together. Everything is in our [terms and conditions](https://www.trodoway.be/en/terms).",
+      "trefwoorden": [
+        "cancel",
+        "cancellation",
+        "cancelation",
+        "refund",
+        "money back",
+        "cancellation insurance",
+        "bad weather",
+        "ill",
+        "sick",
+        "leave early"
+      ],
+      "gecontroleerd": "2026-12-02"
+    },
+    {
+      "id": "groepen",
+      "categorie": "reserveren",
+      "vraag": "Can I come with a group?",
+      "antwoord": "Only on request. Tro Do Way is a small nature campsite and not well equipped for larger groups. There is no separate group field.\n\nEach pitch has room for 1 camping unit with at most 1 small extra tent. More tents therefore means more pitches. Coming with a group? Contact us first at [info@trodoway.be](mailto:info@trodoway.be) and we will look at the options together.",
+      "trefwoorden": [
+        "group",
+        "groups",
+        "friends",
+        "family",
+        "group of friends",
+        "youth group",
+        "scouts",
+        "club",
+        "many people",
+        "party",
+        "stag",
+        "hen"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "meerdere-plekken",
+      "categorie": "reserveren",
+      "vraag": "Can I book several pitches next to each other?",
+      "antwoord": "Certainly. Make one booking per pitch and mention in the notes who you would like to be near. Are you more than 6 adults? Please contact us first.",
+      "trefwoorden": [
+        "several pitches",
+        "next to each other",
+        "together",
+        "side by side",
+        "two pitches",
+        "neighbours",
+        "friends next to us"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "huurtenten",
+      "categorie": "reserveren",
+      "vraag": "Can I also rent a tent?",
+      "antwoord": "At the moment you cannot rent a tent from us yet. We are working on a few special rental tents, but they cannot be booked yet. As soon as there is news, you will read it on [www.trodoway.be/en](https://www.trodoway.be/en).",
+      "trefwoorden": [
+        "rent",
+        "rental",
+        "rental tent",
+        "safari tent",
+        "glamping",
+        "Tentes Légendaires",
+        "accommodation",
+        "without a tent",
+        "bed"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "inchecken",
+      "categorie": "aankomst",
+      "vraag": "What time can I check in?",
+      "antwoord": "You are welcome **every day from 14:00 to 21:00**. When you arrive, please stop at reception first, before you set up your tent, motorhome or caravan.\n\nArriving on a **Friday or Saturday**? Between 18:00 and 20:00 you cannot check in, because we are serving dinner in the gastropub. Plan your arrival before 18:00 or after 20:00.",
+      "trefwoorden": [
+        "check in",
+        "check-in",
+        "arrival",
+        "arrive",
+        "what time",
+        "arrival time",
+        "reception",
+        "checkin",
+        "Friday",
+        "Saturday"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "eerder-inchecken",
+      "categorie": "aankomst",
+      "vraag": "Can I arrive before 14:00?",
+      "antwoord": "Unfortunately, arriving earlier is not possible: we need that time for maintenance and to catch our breath. There are also no parking spaces on the campsite where you could wait until 14:00.",
+      "trefwoorden": [
+        "earlier",
+        "early",
+        "early check-in",
+        "check in earlier",
+        "morning",
+        "before 14",
+        "wait"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "laat-aankomen",
+      "categorie": "aankomst",
+      "vraag": "I will arrive after 21:00. Is that possible?",
+      "antwoord": "Arriving after 21:00 is only possible if you have **arranged it with us in advance**. So call or email us in good time: [info@trodoway.be](mailto:info@trodoway.be) or +32 61 39 52 93.\n\nBetween 22:00 and 08:00 no motor vehicles may drive on the campsite. If you are later, park your car next to the campsite and walk to your pitch.",
+      "trefwoorden": [
+        "late",
+        "later",
+        "after 21",
+        "evening",
+        "night",
+        "traffic jam",
+        "delay",
+        "arrive late",
+        "too late",
+        "vehicles",
+        "driving after 22"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "uitchecken",
+      "categorie": "aankomst",
+      "vraag": "What time do I have to leave?",
+      "antwoord": "Check-out is **before 11:00**. Would you like to leave later? That is only possible by arrangement, for €5 per person. Just ask at reception.",
+      "trefwoorden": [
+        "check out",
+        "check-out",
+        "checkout",
+        "departure",
+        "leave",
+        "what time leave",
+        "late check-out",
+        "last day"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "receptie",
+      "categorie": "aankomst",
+      "vraag": "When is reception open?",
+      "antwoord": "During the school holidays reception is open from **8:30 to 12:00** and from **14:00 to 23:00**, just like the bar. Outside the holidays you will find the opening hours on the board by the gastropub.\n\nGood to know: check-in is from 14:00 to 21:00 and check-out before 11:00.",
+      "trefwoorden": [
+        "reception",
+        "opening hours",
+        "opening times",
+        "open",
+        "staffed",
+        "desk",
+        "nobody there",
+        "when open",
+        "what time open"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "adres",
+      "categorie": "aankomst",
+      "vraag": "What is the address?",
+      "antwoord": "Camping Tro Do Way, Rue Trô Do Wé 2, 6687 Bertogne, Belgium. [Plan your route with Google Maps](https://www.google.com/maps/search/?api=1&query=Rue+Tr%C3%B4+Do+W%C3%A9+2+6687+Bertogne).",
+      "trefwoorden": [
+        "address",
+        "where",
+        "location",
+        "route",
+        "directions",
+        "navigation",
+        "gps",
+        "google maps",
+        "Bertogne",
+        "how to get there"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "parkeren",
+      "categorie": "aankomst",
+      "vraag": "Where do I park my car?",
+      "antwoord": "A **maximum of 1 car** per pitch is allowed on the campsite. On a camping pitch (firm ground) it can stay on your pitch. With the tent pitches you cannot drive up to your pitch: you park in one of our car parks within walking distance, and wheelbarrows are ready for your belongings.\n\nA second car goes in the car park next to the campsite. On the campsite the speed limit is 5 km/h and the paths must always be kept clear for the emergency services.",
+      "trefwoorden": [
+        "parking",
+        "park",
+        "car",
+        "car park",
+        "second car",
+        "extra car",
+        "wheelbarrow",
+        "luggage",
+        "trailer",
+        "speed",
+        "5 km"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "tentplek-kampeerplek",
+      "categorie": "plekken",
+      "vraag": "What is the difference between a tent pitch and a camping pitch?",
+      "antwoord": "**Tent pitch:** grass, 6 A electricity and a fixed fireplace of its own. No car on the pitch: you park within walking distance and borrow a wheelbarrow for your belongings. Also suitable for larger tents. All tent pitches are right by the stream. The new tent pitches 51 to 56 can be booked from 1 June 2027.\n\n**Camping pitch:** suitable for tents, cars, roof tents, motorhomes, folding campers and caravans. Firm natural ground of small stones or forest soil, 6 A electricity and a fireplace of its own. Motorhomes and caravans up to 6.5 metres.\n\nSee all pitches at [www.trodoway.be/en/book](https://www.trodoway.be/en/book).",
+      "trefwoorden": [
+        "tent pitch",
+        "camping pitch",
+        "difference",
+        "type of pitch",
+        "grass",
+        "stream",
+        "roof tent",
+        "folding camper",
+        "trailer tent",
+        "which pitch"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "maximale-lengte",
+      "categorie": "plekken",
+      "vraag": "Can I come with a large motorhome or caravan?",
+      "antwoord": "Because of our narrow paths, tight bends and lots of greenery, the **maximum length is 6.5 metres**. If your vehicle is longer, we unfortunately have to turn you away on arrival and you are not entitled to a refund.",
+      "trefwoorden": [
+        "motorhome",
+        "camper",
+        "campervan",
+        "RV",
+        "caravan",
+        "length",
+        "large",
+        "long",
+        "metres",
+        "meters",
+        "6.5",
+        "6,5",
+        "van",
+        "folding camper"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "plek-caravan",
+      "categorie": "plekken",
+      "vraag": "Which pitch is best with a caravan or motorhome?",
+      "antwoord": "Choose a spacious camping pitch that is easy to reach. Not every pitch is equally easy to reach with a caravan: at some places the path is a dead end and the bends are tight.\n\nNot sure? Let us choose a pitch for you: we only confirm each request after checking that your camping unit fits.",
+      "trefwoorden": [
+        "caravan",
+        "motorhome",
+        "camper",
+        "which pitch",
+        "spacious pitch",
+        "large pitch",
+        "accessible",
+        "manoeuvre",
+        "turning",
+        "shade"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "bijzettent",
+      "categorie": "plekken",
+      "vraag": "Can I put up an extra small tent?",
+      "antwoord": "Each pitch may have **1 camping unit**, with at most **1 small extra tent** that you cannot stand up in. Need more tents? Then book an extra pitch.",
+      "trefwoorden": [
+        "extra tent",
+        "second tent",
+        "small tent",
+        "children's tent",
+        "kids tent",
+        "two tents",
+        "awning",
+        "number of tents"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "partytent",
+      "categorie": "plekken",
+      "vraag": "Can I put up a party tent or a tarp?",
+      "antwoord": "Party tents (gazebos) are not allowed, but putting up a nice **tarp** is absolutely fine! That way the campsite keeps its natural atmosphere.",
+      "trefwoorden": [
+        "party tent",
+        "gazebo",
+        "marquee",
+        "tarp",
+        "canopy",
+        "shelter",
+        "pavilion",
+        "rain cover"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "hangmat",
+      "categorie": "plekken",
+      "vraag": "Is there room for a hammock?",
+      "antwoord": "Yes, we have a number of pitches with suitable trees for building a nice bivouac. Mention in the notes of your booking that you are bringing a hammock.",
+      "trefwoorden": [
+        "hammock",
+        "bivouac",
+        "bivvy",
+        "trees",
+        "tree",
+        "hang",
+        "bushcraft",
+        "tarp"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "grondzeil",
+      "categorie": "plekken",
+      "vraag": "Can I use a groundsheet?",
+      "antwoord": "Only a **breathable** groundsheet, such as a tent carpet or mesh cloth. Non-breathable groundsheets are not allowed: they suffocate the soil and damage the grass.\n\nNo groundsheet at all is fine too: tents are breathable.",
+      "trefwoorden": [
+        "groundsheet",
+        "ground sheet",
+        "tent carpet",
+        "footprint",
+        "mesh",
+        "breathable",
+        "plastic",
+        "floor"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "stroom",
+      "categorie": "voorzieningen",
+      "vraag": "Is there electricity on the pitches?",
+      "antwoord": "Yes, every pitch has an electricity connection of **6 A with a CEE plug**, good for about 1300 watts. You can rent adapters and extension cables from us for €2 per day.\n\n**3 kWh per night** is included per pitch. We add that up over your whole stay: for 4 nights you therefore have 12 kWh. Consumption is measured per pitch. If you use more, we charge **{stroom_kwh} per extra kWh**.\n\nWe are off-grid, so using air conditioning or charging an electric car is not possible. A small electric heater is allowed.",
+      "trefwoorden": [
+        "electricity",
+        "power",
+        "hook-up",
+        "hookup",
+        "connection",
+        "CEE",
+        "plug",
+        "amp",
+        "6A",
+        "kWh",
+        "watt",
+        "extension cable",
+        "adapter",
+        "consumption",
+        "heater",
+        "heating"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "airco-auto-laden",
+      "categorie": "voorzieningen",
+      "vraag": "Can I use air conditioning or charge my electric car?",
+      "antwoord": "No. We are off-grid and run on a generator and batteries, with a limited power supply. That is why air conditioning is not allowed and you cannot charge an electric car here.",
+      "trefwoorden": [
+        "air conditioning",
+        "aircon",
+        "airco",
+        "cooling",
+        "electric car",
+        "charge car",
+        "charging",
+        "charging point",
+        "EV",
+        "tesla",
+        "hybrid",
+        "off-grid"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "douches",
+      "categorie": "voorzieningen",
+      "vraag": "How do the showers work?",
+      "antwoord": "Our sanitary facilities are heated. The showers work with tokens: **€1 = 5 minutes of hot water**. That way we use our precious spring water sparingly.",
+      "trefwoorden": [
+        "shower",
+        "showers",
+        "hot water",
+        "token",
+        "tokens",
+        "coins",
+        "toilet",
+        "toilets",
+        "wc",
+        "bathroom",
+        "facilities"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "drinkwater",
+      "categorie": "voorzieningen",
+      "vraag": "Is the water drinkable?",
+      "antwoord": "Our water is spring water from a natural spring. It is filtered and tested every month, but it is **not officially approved drinking water**. So use it at your own discretion.\n\nThe water is collected in a reservoir and is not unlimited: please use it sparingly. Washing cars is not allowed.",
+      "trefwoorden": [
+        "drinking water",
+        "water",
+        "drink",
+        "tap water",
+        "spring water",
+        "drinkable",
+        "potable",
+        "fill up",
+        "water tank",
+        "jerrycan"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "afvalwater",
+      "categorie": "voorzieningen",
+      "vraag": "Where can I empty my chemical toilet or grey water?",
+      "antwoord": "You can only empty a chemical toilet at the disposal point of the **second sanitary building**. We have no disposal point for grey water; the nearest one is in Houffalize.\n\nWaste water may never be discharged on the grounds or in the stream.",
+      "trefwoorden": [
+        "chemical toilet",
+        "cassette",
+        "empty toilet",
+        "grey water",
+        "gray water",
+        "waste water",
+        "disposal point",
+        "dump",
+        "service point",
+        "black water"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "wasmachine",
+      "categorie": "voorzieningen",
+      "vraag": "Is there a washing machine or dryer?",
+      "antwoord": "Yes, there is a washing machine and a dryer. One cycle costs €4.",
+      "trefwoorden": [
+        "washing machine",
+        "dryer",
+        "tumble dryer",
+        "laundry",
+        "wash clothes",
+        "washing",
+        "drying"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "vuur-stoken",
+      "categorie": "vuur",
+      "vraag": "Can I make a campfire?",
+      "antwoord": "A small fire is allowed, but **only if the weather permits**. We decide whether it is safe enough. We do that with a fire code, which you can see on site at reception and on the board:\n\n**Green:** a small campfire is allowed.\n**Orange:** no open fire; a barbecue and a closed wood stove are allowed.\n**Red:** no fire, only a gas barbecue.\n\nThe code can change every day, also because of an official fire ban from the province. So we cannot promise in advance that you will be able to make a fire.\n\nThe rules: fire only in a **closed fire bowl**, never directly on the grass. Always a bucket of water next to the fire, never leave it unattended and put it out before going to sleep. Ashes go in the ash wheelbarrow by the woodshed, not in the forest or the waste containers.",
+      "trefwoorden": [
+        "campfire",
+        "fire",
+        "small fire",
+        "make a fire",
+        "fire ban",
+        "fire code",
+        "drought",
+        "open fire",
+        "fireplace",
+        "ashes"
+      ],
+      "gecontroleerd": "2026-12-02"
+    },
+    {
+      "id": "vuurschaal",
+      "categorie": "vuur",
+      "vraag": "Can I bring my own fire bowl or fire basket?",
+      "antwoord": "Your own **fire bowl** is allowed if it is completely closed at the bottom and large enough to use safely. Never put it directly on the grass: there must always be stones underneath, and you will find them all over the campsite. **Fire baskets** are not allowed.\n\nNo fire bowl of your own? For the camping pitches you can borrow one from us, as well as a bucket for water. The tent pitches have their own fixed fireplace.",
+      "trefwoorden": [
+        "fire bowl",
+        "fire pit",
+        "fire basket",
+        "brazier",
+        "borrow",
+        "own fire bowl",
+        "bring",
+        "bucket",
+        "fireplace"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "hout",
+      "categorie": "vuur",
+      "vraag": "Where do I get wood for the fire?",
+      "antwoord": "You can buy firewood from us: a mix of oak, beech and birch. We also have kindling.\n\nBringing your own wood is fine, as long as there are no nails, screws or the like in it. **Collecting wood is not allowed**: sawing, breaking or gathering branches in the forest is prohibited. That way we protect the nature around Tro Do Way together.",
+      "trefwoorden": [
+        "wood",
+        "firewood",
+        "logs",
+        "collect wood",
+        "branches",
+        "firelighters",
+        "kindling",
+        "buy wood",
+        "own wood"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "barbecue",
+      "categorie": "vuur",
+      "vraag": "Can I have a barbecue?",
+      "antwoord": "Yes, a **gas barbecue** is allowed all year round. For a **charcoal barbecue** the same rules apply as for a campfire. **Disposable barbecues are strictly prohibited.**",
+      "trefwoorden": [
+        "barbecue",
+        "bbq",
+        "grill",
+        "grilling",
+        "gas barbecue",
+        "charcoal",
+        "disposable barbecue",
+        "weber",
+        "cooking",
+        "camping stove"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "houtkachel",
+      "categorie": "vuur",
+      "vraag": "Can I use a wood stove in my tent?",
+      "antwoord": "Yes, a wood stove in a tent designed for it is allowed! The same rules apply as for making a fire.",
+      "trefwoorden": [
+        "wood stove",
+        "tent stove",
+        "stove",
+        "winter camping",
+        "keep warm",
+        "heating",
+        "winter"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "gastropub-diner",
+      "categorie": "eten",
+      "vraag": "Can I eat at the campsite?",
+      "antwoord": "Yes! On **Friday and Saturday evenings** you join one long table for a convivial three-course dinner with local produce: sharing boards with cold cuts and cheeses from the region, then the BBQ with organic meat, salads, vegetables and homemade dips, and a dessert. We eat together and start at **18:30** for everyone; other days or times are not possible.\n\n**Adults:** €39\n**Children aged 3 to 11:** €19\n**Children under 3:** eat for free\n\nVegetarian, vegan, gluten-free or an allergy? That is only possible by arrangement and depends on the menu and how busy we are. Let us know in advance and we will see what we can do. Dogs are not allowed inside. The gastropub is only open when the campsite is open.\n\nMore information at [www.trodoway.be/en/food-drink](https://www.trodoway.be/en/food-drink).",
+      "trefwoorden": [
+        "eat",
+        "dinner",
+        "restaurant",
+        "gastropub",
+        "evening meal",
+        "menu",
+        "BBQ",
+        "Friday",
+        "Saturday",
+        "long table",
+        "vegetarian",
+        "vegan",
+        "allergy",
+        "allergens",
+        "dinner price",
+        "children's price",
+        "18:30"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "restaurant-reserveren",
+      "categorie": "eten",
+      "vraag": "Do I need to book for dinner?",
+      "antwoord": "Yes, we recommend it: there are only a limited number of places, and full is full. You book via the form at [www.trodoway.be/en/food-drink](https://www.trodoway.be/en/food-drink); you will receive a confirmation from us by email.\n\nCan't make it after all? Cancelling is free until 12:00 on the day itself. If you cancel later or don't show up, we charge the price of the dinner.",
+      "trefwoorden": [
+        "book dinner",
+        "book a table",
+        "table reservation",
+        "restaurant booking",
+        "place",
+        "full",
+        "cancel dinner",
+        "no-show",
+        "form"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "pannenkoeken",
+      "categorie": "eten",
+      "vraag": "Can I have breakfast at the campsite?",
+      "antwoord": "On **Saturday mornings** we make fresh pancakes in the gastropub. During the school holidays also on **Wednesday mornings**. On other days you can order fresh rolls from the baker (see the question about bread).",
+      "trefwoorden": [
+        "breakfast",
+        "pancakes",
+        "pancake",
+        "Saturday morning",
+        "Wednesday morning",
+        "Wednesday",
+        "morning"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "brood",
+      "categorie": "eten",
+      "vraag": "Can I order bread?",
+      "antwoord": "Yes! From **Thursday to Tuesday** the baker brings fresh bread to the campsite in the morning (not on Wednesdays). Fill in the bread list in the gastropub **before 17:30**, and your bread will be ready the next morning.",
+      "trefwoorden": [
+        "bread",
+        "rolls",
+        "baker",
+        "bakery",
+        "order",
+        "croissant",
+        "breakfast",
+        "bread list",
+        "fresh bread",
+        "Wednesday"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "bar",
+      "categorie": "eten",
+      "vraag": "Is there a bar?",
+      "antwoord": "Yes, in our bar with terrace you can choose from more than 30 Ardennes beers, coffee from Café Liégeois and a nice selection of teas, ciders and wines. The bar also has free wifi.\n\nDuring the school holidays the bar is open from **8:30 to 12:00** and from **14:00 to 23:00**. If the bar empties early in the evening, we sometimes close a little earlier. On **Sunday evenings** the bar is always closed. Outside the holidays you will find the opening hours on the board by the gastropub.",
+      "trefwoorden": [
+        "bar",
+        "drink",
+        "drinks",
+        "beer",
+        "beers",
+        "craft beer",
+        "terrace",
+        "coffee",
+        "wine",
+        "pub",
+        "opening hours",
+        "opening times",
+        "what time open",
+        "Sunday",
+        "closed"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "hond",
+      "categorie": "huisregels",
+      "vraag": "Can I bring my dog?",
+      "antwoord": "Yes, dogs are welcome! A maximum of **2 dogs per pitch**; please mention when booking that you are bringing a dog.\n\nGood to know:\n**Always on a lead** on the campsite.\n**No toilet walks** on the grounds.\nNot in the gastropub, the sanitary facilities or other buildings.\nNever leave your dog alone on the campsite.\n\nSome breeds are only welcome after consultation (see the next question).",
+      "trefwoorden": [
+        "dog",
+        "dogs",
+        "pet",
+        "pets",
+        "animal",
+        "puppy",
+        "lead",
+        "leash",
+        "on a lead",
+        "walk the dog"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "hondenrassen",
+      "categorie": "huisregels",
+      "vraag": "Are all dog breeds welcome?",
+      "antwoord": "These breeds are only welcome after consultation. So please contact us first at [info@trodoway.be](mailto:info@trodoway.be):\n\nAkita Inu, American Staffordshire Terrier, Bandog, Bull Terrier, Dogo Argentino, Dogue de Bordeaux, Staffordshire Bull Terrier, Fila Brasileiro, Mastiff (all origins), Pit Bull Terrier, Rhodesian Ridgeback, Rottweiler and Tosa Inu.",
+      "trefwoorden": [
+        "breed",
+        "breeds",
+        "dog breed",
+        "staffordshire",
+        "staffie",
+        "amstaff",
+        "rottweiler",
+        "pitbull",
+        "pit bull",
+        "mastiff",
+        "akita",
+        "ridgeback",
+        "consultation",
+        "dangerous dog",
+        "list"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "stilte-muziek",
+      "categorie": "huisregels",
+      "vraag": "Are there quiet hours? Can I play music?",
+      "antwoord": "Between **23:00 and 08:00** the campsite is quiet. A quiet chat by the fire is of course fine, as long as other guests are not disturbed.\n\nMusic is not allowed: we are a nature campsite and like to keep things peaceful.",
+      "trefwoorden": [
+        "quiet",
+        "quiet hours",
+        "silence",
+        "night",
+        "noise",
+        "music",
+        "speaker",
+        "radio",
+        "party",
+        "peaceful",
+        "bedtime"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "dagbezoekers",
+      "categorie": "huisregels",
+      "vraag": "Can friends or family visit me?",
+      "antwoord": "Yes, after consulting us in advance. Let us know in good time who is coming and when, at [info@trodoway.be](mailto:info@trodoway.be). A day visitor pays **€2.50 per person**.",
+      "trefwoorden": [
+        "visit",
+        "visitors",
+        "day visit",
+        "day visitor",
+        "friends",
+        "family",
+        "drop by",
+        "guests",
+        "come over"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "kinderen",
+      "categorie": "huisregels",
+      "vraag": "What should I know when coming with children?",
+      "antwoord": "Children under 12 may not be left alone on the campsite. There is a baby changing corner in the sanitary building, and a baby cot and high chair are available (in limited numbers).\n\nIn the stream children can paddle and build dams to their heart's content.",
+      "trefwoorden": [
+        "children",
+        "child",
+        "kids",
+        "baby",
+        "toddler",
+        "baby cot",
+        "cot",
+        "crib",
+        "high chair",
+        "changing",
+        "nappies",
+        "diapers",
+        "changing table",
+        "family"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "afval",
+      "categorie": "huisregels",
+      "vraag": "Where do I put my rubbish?",
+      "antwoord": "Household waste goes in the containers at the campsite exit. Glass goes in the bottle bank by the containers, with crates next to it for beer bottles. Please don't throw away any more glass after 21:00. Bulky waste is not allowed.\n\nDon't leave rubbish or food scraps outside at night, or you will get a visit from foxes and other animals. And leave your pitch clean, the way you would like to find it yourself.",
+      "trefwoorden": [
+        "rubbish",
+        "waste",
+        "trash",
+        "garbage",
+        "bin",
+        "container",
+        "glass",
+        "bottle bank",
+        "bottles",
+        "bin bag",
+        "recycling",
+        "sorting",
+        "bulky waste",
+        "foxes"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "zwemmen",
+      "categorie": "omgeving",
+      "vraag": "Can you swim near the campsite?",
+      "antwoord": "In the stream on the campsite you can paddle and build dams, but it is too shallow to swim in.\n\nMaboge-Plage is 15 minutes away by car; there you can swim in the Ourthe.",
+      "trefwoorden": [
+        "swim",
+        "swimming",
+        "swimming pool",
+        "pool",
+        "stream",
+        "river",
+        "Ourthe",
+        "Maboge",
+        "paddle",
+        "water",
+        "play",
+        "build dams"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "wandelen-fietsen",
+      "categorie": "omgeving",
+      "vraag": "Can I hike or mountain bike from the campsite?",
+      "antwoord": "Definitely! Several hiking and mountain bike routes start right at the campsite, through the forests and hills of the Ardennes. You will find our favourites at [www.trodoway.be/en/hiking-mtb](https://www.trodoway.be/en/hiking-mtb).",
+      "trefwoorden": [
+        "hiking",
+        "hike",
+        "walk",
+        "walking",
+        "mountain bike",
+        "MTB",
+        "cycling",
+        "bike route",
+        "routes",
+        "komoot",
+        "Chouffe",
+        "Houffalize",
+        "forest",
+        "running",
+        "trail"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "uitstapjes",
+      "categorie": "omgeving",
+      "vraag": "What is there to do in the area?",
+      "antwoord": "Plenty! Think of the caves of Han, Hotton and Remouchamps, the Bastogne War Museum, the Euro Space Center, kayaking on the Ourthe, the castle of La Roche and a brewery visit at Chouffe or Lupulus.\n\nYou will find our tips by theme (nature, castles, towns, caves, breweries and more) under [Days out](https://www.trodoway.be/en/days-out).",
+      "trefwoorden": [
+        "day trips",
+        "activities",
+        "things to do",
+        "sights",
+        "sightseeing",
+        "day out",
+        "caves",
+        "Han",
+        "Bastogne",
+        "La Roche",
+        "kayak",
+        "canoe",
+        "brewery",
+        "Chouffe",
+        "children",
+        "rain"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "regen",
+      "categorie": "omgeving",
+      "vraag": "What do we do when it rains?",
+      "antwoord": "Then join us in Plan B, our new space: it has a kitchen, tables and wifi. The bar with terrace is also a nice place to shelter. Looking for a day out? Have a look at [Action & discovery](https://www.trodoway.be/en/days-out?filter=actie-ontdekking), for example for the caves nearby.",
+      "trefwoorden": [
+        "rain",
+        "bad weather",
+        "rainy",
+        "indoors",
+        "shelter",
+        "plan B",
+        "kitchen",
+        "room",
+        "covered",
+        "cold"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "wifi-bereik",
+      "categorie": "praktisch",
+      "vraag": "Is there wifi or mobile reception?",
+      "antwoord": "In our little valley there is (almost) **no mobile reception**. Ideal for slowing down! You will find free wifi in the bar and in Plan B, our new space. It is not fast internet.",
+      "trefwoorden": [
+        "wifi",
+        "wi-fi",
+        "wlan",
+        "internet",
+        "reception",
+        "signal",
+        "network",
+        "4G",
+        "5G",
+        "phone",
+        "mobile",
+        "coverage",
+        "calling"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "werken",
+      "categorie": "praktisch",
+      "vraag": "Can I work at the campsite?",
+      "antwoord": "To be honest, Tro Do Way is not set up for working. There is **no fast internet**, and you cannot work in the bar. If you really need to get something done, you can only do so in Plan B, our new space. Don't count on video calls or sending large files: you are here mainly to slow down.",
+      "trefwoorden": [
+        "work",
+        "working",
+        "remote work",
+        "workation",
+        "laptop",
+        "online meeting",
+        "video call",
+        "zoom",
+        "teams",
+        "fast internet",
+        "office",
+        "remote"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "koelkast",
+      "categorie": "praktisch",
+      "vraag": "Is there a fridge or freezer?",
+      "antwoord": "Yes, by the washing-up building there is a shared fridge, and there is a freezer for your ice packs.",
+      "trefwoorden": [
+        "fridge",
+        "refrigerator",
+        "freezer",
+        "frozen",
+        "ice packs",
+        "cool box",
+        "cooler",
+        "ice",
+        "washing-up"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "contact",
+      "categorie": "praktisch",
+      "vraag": "How do I contact you?",
+      "antwoord": "Email us at [info@trodoway.be](mailto:info@trodoway.be) or call +32 61 39 52 93. On the campsite itself you will find us at reception.",
+      "trefwoorden": [
+        "contact",
+        "call",
+        "phone",
+        "phone number",
+        "telephone",
+        "mail",
+        "email",
+        "e-mail",
+        "ask a question",
+        "reach"
+      ],
+      "gecontroleerd": "2026-12-01"
+    },
+    {
+      "id": "maximaal-verblijf",
+      "categorie": "praktisch",
+      "vraag": "What is the maximum length of stay?",
+      "antwoord": "You can camp with us for a maximum of 3 consecutive months. Living permanently on the campsite is not allowed.",
+      "trefwoorden": [
+        "long stay",
+        "months",
+        "maximum",
+        "how long",
+        "season",
+        "live",
+        "permanent",
+        "stay longer",
+        "extend"
+      ],
+      "gecontroleerd": "2026-12-01"
+    }
+  ]
+}
