@@ -521,7 +521,7 @@
       "id": "stroom",
       "categorie": "voorzieningen",
       "vraag": "Y a-t-il de l'électricité sur les emplacements?",
-      "antwoord": "Oui, chaque emplacement dispose d'un raccordement électrique de **6 A avec prise CEE**, soit environ 1300 watts. Tu peux louer des adaptateurs et des rallonges chez nous pour 2 € par jour.\n\nPar emplacement, **3 kWh par nuit** sont inclus. Nous les additionnons sur l'ensemble de ton séjour: pour 4 nuits, tu as donc 12 kWh. La consommation est mesurée par emplacement. Si tu consommes plus, nous comptons **{stroom_kwh} par kWh supplémentaire**.\n\nNous sommes hors réseau (off-grid): il n'est donc pas possible d'utiliser un climatiseur ni de recharger une voiture électrique. Un petit radiateur électrique est autorisé.",
+      "antwoord": "Oui, chaque emplacement dispose d'un raccordement électrique de **6 A avec prise CEE**, soit environ 1300 watts. Tu peux louer un adaptateur ou une rallonge à la réception.\n\nPar emplacement, **3 kWh par nuit** sont inclus. Nous les additionnons sur l'ensemble de ton séjour: pour 4 nuits, tu as donc 12 kWh. La consommation est mesurée par emplacement. Si tu consommes plus, nous comptons **{stroom_kwh} par kWh supplémentaire**.\n\nNous sommes hors réseau (off-grid): il n'est donc pas possible d'utiliser un climatiseur ni de recharger une voiture électrique. Un petit radiateur électrique est autorisé.",
       "trefwoorden": [
         "électricité",
         "courant",
