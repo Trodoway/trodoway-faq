@@ -504,7 +504,7 @@
       "id": "grondzeil",
       "categorie": "plekken",
       "vraag": "Puis-je utiliser un tapis de sol?",
-      "antwoord": "Uniquement un tapis de sol **respirant**, comme un tapis de tente ou une toile en mesh. Les tapis de sol non respirants ne sont pas autorisés: ils étouffent le sol et abîment l'herbe.\n\nSans tapis de sol, c'est très bien aussi: les tentes sont respirantes.",
+      "antwoord": "Seul un **tapis de tente** est autorisé. Sans tapis de sol, c'est toujours permis.\n\nUn tapis de tente est une natte tissée à structure ouverte: l'air et la lumière passent, l'herbe en dessous n'étouffe pas. Les autres tapis de sol ne sont pas autorisés.",
       "trefwoorden": [
         "tapis de sol",
         "bâche",
@@ -874,7 +874,7 @@
       "id": "stilte-muziek",
       "categorie": "huisregels",
       "vraag": "Y a-t-il des heures de calme? Puis-je mettre de la musique?",
-      "antwoord": "Entre **23h00 et 08h00**, le camping est au calme. Bavarder tranquillement autour du feu est bien sûr permis, tant que cela ne dérange pas les autres campeurs.\n\nLa musique n'est pas autorisée: nous sommes un camping nature et nous aimons le calme.",
+      "antwoord": "Entre **23h00 et 08h00**, le camping dort. Papoter autour du feu, c'est permis, à voix de chambre à coucher.\n\nLa musique n'est pas autorisée: nous sommes un camping nature, ici on entend le ruisseau et le crépitement du feu.",
       "trefwoorden": [
         "calme",
         "silence",
