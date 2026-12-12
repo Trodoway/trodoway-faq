@@ -75,7 +75,7 @@
       "id": "boeking-bevestigd",
       "categorie": "reserveren",
       "vraag": "When is my booking final?",
-      "antwoord": "We check every request by hand, so we know for sure that your camping unit fits on the pitch. You then receive an email from us with the confirmation and a payment request. So you only pay after our confirmation.\n\nIf the total is €300 or less, you pay everything at once. If it is more than €300, you pay half within 3 days of our confirmation and the other half no later than one month before your arrival.\n\nYour booking is **final as soon as we have received your payment** (if you pay in two instalments: as soon as the first half has arrived).\n\nNothing received? Have a look in your spam folder: especially with Hotmail and Outlook addresses, that email sometimes ends up there.",
+      "antwoord": "We check every request by hand, so we know for sure that your camping unit fits on the pitch. You then receive an email from us with the confirmation and a payment request. So you only pay after our confirmation.\n\nIf the total is €300 or less, you pay everything at once. If it is more than €300, you pay in two parts: first €300 within 3 days of our confirmation, and the rest no later than one month before your arrival. Above €600, you pay half first and the other half later. If you arrive within a month, you pay everything at once.\n\nYour booking is **final as soon as we have received your payment** (if you pay in two instalments: as soon as the first part has arrived).\n\nNothing received? Have a look in your spam folder: especially with Hotmail and Outlook addresses, that email sometimes ends up there.",
       "trefwoorden": [
         "confirmation",
         "confirmed",
